@@ -1,122 +1,45 @@
-\# João Felipe | Data Analytics Portfolio 📊
+# João Felipe | Data Analytics & Business Intelligence
 
+**Business experience applied to data analysis, visualization and decision-making.**
 
+[Explore the portfolio — PT / EN](https://jfwelias-tech.github.io/portfolio-dados/) · [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) · [Résumé — EN](https://jfwelias-tech.github.io/portfolio-dados/assets/CV_Joao_Felipe_EN.pdf) · [Currículo — PT](https://jfwelias-tech.github.io/portfolio-dados/assets/CV_Joao_Felipe_PT.pdf)
 
-\### Business Operations | Data Analytics | Business Intelligence
+I work in business administration and Business Intelligence, using sales, orders and production indicators to support everyday decisions. This portfolio brings that experience together with my studies in Data Science through projects in data quality, exploratory analysis, visualization and predictive modeling.
 
+My background includes a master's degree in Development Studies from Uppsala University, a bachelor's degree in International Relations from PUC-SP, and Data Analytics training at HARVE (94 hours). I am currently studying Data Science.
 
+## Featured projects
 
-Welcome to my Data Analytics portfolio!
+| Project | Analytical focus | Tools and methods | Status |
+| --- | --- | --- | --- |
+| **01 · [Olist Challenge](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/)** | Investigate sales, repeat purchasing and logistics using historical Brazilian e-commerce data. | Power BI, Power Query; DAX in development | In development |
+| **02 · [Human Development in Brazil](https://jfwelias-tech.github.io/portfolio-dados/projects/idhm-brasil/)** | Compare education, income and longevity across **5,565 municipalities**, using the 1991, 2000 and 2010 census-based indicators. | Python, pandas, exploratory analysis | Published |
+| **03 · [Alô, Cidade! — Curitiba's 156 Service Requests](https://jfwelias-tech.github.io/portfolio-dados/projects/alo-cidade/)** | Audit duplicate records and investigate demand patterns across **39,451 distinct requests** for municipal services. | SQL, MySQL, CTEs, window functions | Published |
+| **04 · [Titanic — Would Your Character Survive?](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/)** | Compare classification models and explore their estimates through an interactive passenger simulator. | Python, pandas, logistic regression, decision trees | Published |
 
+**Olist is an academic case study inspired by a simulated consulting challenge.** Data preparation and validation are underway; the dashboard and validated business findings are still in development.
 
+The published projects are available to explore online. Their documentation explains the methods, limitations and areas for further improvement.
 
-I am a business professional transitioning into Data Analytics, with experience in business administration, sales operations, international business, and process management.
+## Explore the analysis and code
 
+- **[Olist — project notes](projects/olist/README.md):** scope, original data source, preparation work and current progress.
+- **[IDHM — documentation and reproduction steps](projects/idhm-brasil/README.md):** dataset, Python processing, validation checks and the interactive dashboard.
+- **[Alô, Cidade! — SQL scripts](projects/alo-cidade/sql/README.md):** data profiling, duplicate auditing, temporal analysis and window functions. [Read the case study documentation in English](projects/alo-cidade/README.en.md).
+- **[Titanic — analysis notebook](Projeto_04_Titanic_Machine_Learning.ipynb):** exploratory analysis, missing-value handling, model comparison and evaluation on a held-out test set. [Project notes](projects/titanic/README.md).
 
+## Run the portfolio locally
 
-My academic background includes graduate studies at \*\*Uppsala University, Sweden\*\*, and specialized training in Data Analytics, covering Python, SQL, Power BI, and statistics.
+The website uses HTML, CSS and JavaScript and is hosted on GitHub Pages. With Git and Python installed:
 
+```bash
+git clone https://github.com/jfwelias-tech/portfolio-dados.git
+cd portfolio-dados
+python -m http.server 8000
+```
 
+Open [localhost:8000](http://localhost:8000). Dataset requirements and instructions for reproducing each analysis are documented in the project links above.
 
-My goal is to combine business knowledge with analytical tools to transform data into actionable insights and support better decision-making.
+## Contact
 
-
-
-\## 🛠️ Technical Skills
-
-
-
-\- \*\*Data Analysis:\*\* Python, pandas, Excel
-
-\- \*\*Databases:\*\* SQL
-
-\- \*\*Data Visualization:\*\* Power BI
-
-\- \*\*Statistics:\*\* Exploratory Data Analysis, descriptive statistics
-
-\- \*\*Version Control:\*\* Git and GitHub (currently developing proficiency)
-
-
-
-\## 📂 Featured Projects
-
-
-
-### 01. Olist Challenge — Sales and Business Performance Analysis
-
-**Status:** In development — initial data profiling and monetary locale corrections performed; full validation pending.
-
-[Open the case study](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/)
-
-[Original public dataset (Olist/Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
-
-### 02. Human Development in Brazilian Municipalities (1991–2010)
-
-
-
-\*\*Status:\*\* In development
-
-
-
-\*\*Objective:\*\* Explore regional inequalities and the evolution of the Municipal Human Development Index (IDHM) in Brazil.
-
-
-
-\*\*Data sources:\*\* Atlas Brasil — UNDP, Ipea and Fundação João Pinheiro.
-
-
-
-\*\*Planned analysis:\*\*
-
-\- Compare human development across Brazilian municipalities.
-
-\- Identify regional disparities.
-
-\- Investigate education, income, and longevity indicators.
-
-\- Create visualizations to communicate findings.
-
-
-
-\*\*Tools:\*\* Python, pandas, Power BI.
-
-
-
-\*Project files and results will be added as the analysis progresses.\*
-
-
-
-\## 🎓 Education \& Professional Background
-
-
-
-\- Graduate studies — Uppsala University, Sweden.
-
-\- Data Analytics training — HARVE (94 hours).
-
-\- Professional experience in business administration, sales operations, and international business.
-
-
-
-\## 🌍 Languages \& International Experience
-
-
-
-Professional background developed across international environments, with experience in cross-cultural communication and multilingual business settings.
-
-
-
-\## 📫 Connect With Me
-
-
-
-\- \*\*GitHub:\*\* https://github.com/jfwelias-tech
-
-
-
-\---
-
-
-
-\*This portfolio documents my progress in Data Analytics through practical projects, analytical problem-solving, and continuous learning.\*
-
+Interested in my work in **Data Analytics or Business Intelligence**? Connect with me on [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) or email [jfwelias@gmail.com](mailto:jfwelias@gmail.com).
