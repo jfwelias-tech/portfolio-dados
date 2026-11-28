@@ -66,7 +66,6 @@
           <nav class="links" aria-label="Navegação principal">
             <a data-nav="projects" href="${url('index.html#projects')}"></a>
             <a data-nav="about" href="${url('index.html#about')}"></a>
-            <a data-nav="skills" href="${url('index.html#skills')}"></a>
             <a data-nav="contact" href="${url('index.html#contact')}"></a>
             <a data-nav="cv" href="${url('assets/CV_Joao_Felipe_PT.pdf')}" download="CV_Joao_Felipe_PT.pdf"></a>
             <a class="github" href="https://github.com/jfwelias-tech/portfolio-dados" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -89,8 +88,8 @@
     const buttons = [...shadow.querySelectorAll('.lang')];
     const nav = Object.fromEntries([...shadow.querySelectorAll('[data-nav]')].map(el => [el.dataset.nav,el]));
     const dictionary = {
-      pt: {projects:'Projetos',about:'Sobre',skills:'Competências',contact:'Contato',cv:'Currículo ↓',file:'CV_Joao_Felipe_PT.pdf'},
-      en: {projects:'Projects',about:'About',skills:'Skills',contact:'Contact',cv:'Résumé ↓',file:'CV_Joao_Felipe_EN.pdf'}
+      pt: {projects:'Projetos',about:'Sobre',contact:'Contato',cv:'Currículo ↓',file:'CV_Joao_Felipe_PT.pdf'},
+      en: {projects:'Projects',about:'About',contact:'Contact',cv:'Résumé ↓',file:'CV_Joao_Felipe_EN.pdf'}
     };
     let lang = 'pt';
     try {if(localStorage.getItem(STORAGE)==='en') lang='en';} catch(_){}
