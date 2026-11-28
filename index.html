@@ -66,18 +66,21 @@
 .hero-intro-v20{background:linear-gradient(115deg,#122e47,#10273d)}
 .hero-intro-v20 .hero-copy>p{color:#e1edf0}
 .hero-intro-v20 .hero-cta .btn-primary,.hero-intro-v20 .hero-cta .btn-quiet{font-size:1rem}
+.hero-intro-v20 .hero-cta .btn-primary span{position:relative;display:inline-block;width:16px;height:16px;flex:0 0 16px;font-size:0}
+.hero-intro-v20 .hero-cta .btn-primary span:before{content:"";position:absolute;top:2px;right:2px;width:8px;height:8px;border-top:2px solid currentColor;border-right:2px solid currentColor}
+.hero-intro-v20 .hero-cta .btn-primary span:after{content:"";position:absolute;left:3px;bottom:3px;width:12px;border-top:2px solid currentColor;transform:rotate(-45deg);transform-origin:left center}
 .hero-intro-v20 .hero-olist{position:relative;isolation:isolate;min-height:490px;padding:28px;display:flex;flex-direction:column;background:linear-gradient(130deg,#18586a,#105061 54%,#0d4153);border-color:#367b85}
 .hero-olist-art{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .hero-olist .display-top{font-size:.8rem;color:#c4f4e5}
 .hero-olist-content{padding:62px 0 36px;flex:1}
 .hero-olist .display-eyebrow{display:block;font-size:.875rem;letter-spacing:.13em;margin:0 0 16px;color:#b8f2dd}
 .hero-olist h2{font-size:clamp(2.5rem,4.2vw,3.8rem);letter-spacing:-.065em;line-height:1.1;margin:0 0 24px;color:#fff}
-.hero-olist h2 span{color:#a3ecd3}
-.hero-olist-question{font-size:clamp(1.25rem,1.8vw,1.5rem);font-weight:750;line-height:1.35;max-width:370px;margin:0 0 22px;color:#fff}
+.hero-olist h2 span{color:#a3ecd3;margin-inline-start:.12em}
+.hero-olist-question{font-size:clamp(1.25rem,1.8vw,1.5rem);font-weight:750;line-height:1.35;max-width:300px;margin:0 0 22px;color:#fff}
 .hero-olist-description{font-size:1.0625rem;line-height:1.6;color:#e0f2f1;max-width:330px;margin:0}
 .hero-olist-status{display:inline-flex;margin-top:20px;border:1px solid #9bf2d0;border-radius:999px;padding:6px 13px;color:#c4ffe8;font-size:.75rem;line-height:1.25;font-weight:800;letter-spacing:.1em}
 .hero-olist-link{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid #78a7a5;padding-top:21px;font-size:1.125rem;font-weight:750;color:#b6f5df}
-.hero-olist-link>span:last-child{font-size:1.5rem}
+.hero-olist-link svg{width:24px;height:24px;flex:0 0 24px}
 .hero-olist-link:hover{color:#fff}
 .hero-olist-link:focus-visible{outline-color:#b4e5d4}
 @media(max-width:900px){.hero-intro-v20 .hero-olist{min-height:0}.hero-olist-content{padding:44px 0}.hero-olist-description{max-width:390px}.hero-olist h2{font-size:clamp(2.5rem,7vw,3.8rem)}}
@@ -130,7 +133,7 @@
       <p class="hero-olist-description" data-pt="Uma análise de vendas, clientes e logística no e-commerce brasileiro." data-en="An analysis of sales, customers and logistics in Brazilian e-commerce.">Uma análise de vendas, clientes e logística no e-commerce brasileiro.</p>
       <span class="hero-olist-status" data-pt="EM DESENVOLVIMENTO" data-en="IN DEVELOPMENT">EM DESENVOLVIMENTO</span>
     </div>
-    <a class="hero-olist-link" href="projects/olist/index.html"><span data-pt="Explorar projeto" data-en="Explore project">Explorar projeto</span><span aria-hidden="true">↗</span></a>
+    <a class="hero-olist-link" href="projects/olist/index.html"><span data-pt="Explorar projeto" data-en="Explore project">Explorar projeto</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M9 5h10v10"/></svg></a>
   </article>
 </div></section>
 <section class="work-section" id="projects"><div class="container"><div class="section-head"><div><span class="section-number">01 / SELECTED WORK</span><h2 data-pt="Projetos em destaque<span class='dot'>.</span>" data-en="Featured projects<span class='dot'>.</span>">Projetos em destaque<span class="dot">.</span></h2></div><p data-pt="Aqui mostro como trabalho com dados: da preparação da base à interpretação dos resultados. Você pode filtrar os projetos pelas ferramentas utilizadas." data-en="These projects show how I work with data, from preparing datasets to interpreting results. Filter by the tools used.">Aqui mostro como trabalho com dados: da preparação da base à interpretação dos resultados. Você pode filtrar os projetos pelas ferramentas utilizadas.</p></div>
