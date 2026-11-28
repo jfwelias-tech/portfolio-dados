@@ -42,7 +42,15 @@ My goal is to combine business knowledge with analytical tools to transform data
 
 
 
-\### 01. Human Development in Brazilian Municipalities (1991–2010)
+### 01. Olist Challenge — Sales and Business Performance Analysis
+
+**Status:** In development — initial data profiling and monetary locale corrections performed; full validation pending.
+
+[Open the case study](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/)
+
+[Original public dataset (Olist/Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+### 02. Human Development in Brazilian Municipalities (1991–2010)
 
 
 

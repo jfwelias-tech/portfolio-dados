@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="assets/about-v3.css">
 <link rel="stylesheet" href="assets/about-v4.css">
 <link rel="stylesheet" href="assets/project-links-v9.css">
-<script src="assets/portfolio-v2.js" defer></script>
+<script src="assets/portfolio-v2.js?v=21" defer></script>
 <script src="assets/cv-language.js" defer></script>
 <link rel="stylesheet" href="assets/portfolio-header-v10.css">
 <link rel="stylesheet" href="assets/projects-cards-v11.css">
@@ -18,8 +18,8 @@
 <script src="assets/portfolio-global-header-v13.js" defer></script>
 <link rel="stylesheet" href="assets/titanic-card-v16.css">
 <link rel="stylesheet" href="assets/idhm-card-v17.css?v=20">
-<link rel="stylesheet" href="assets/world-cup-card-v17.css?v=17">
-<link rel="stylesheet" href="assets/project-labels-v18.css?v=19">
+<link rel="stylesheet" href="assets/olist-v21.css?v=21">
+<link rel="stylesheet" href="assets/project-labels-v18.css?v=21">
 <link rel="stylesheet" href="assets/hero-intro-v20.css?v=20261120">
 <style>
 #project-cards .titanic-card { position:relative; }
@@ -65,43 +65,16 @@
 <section class="work-section" id="projects"><div class="container"><div class="section-head"><div><span class="section-number">01 / SELECTED WORK</span><h2 data-pt="Projetos em destaque<span class='dot'>.</span>" data-en="Featured projects<span class='dot'>.</span>">Projetos em destaque<span class="dot">.</span></h2></div><p data-pt="Aqui mostro como trabalho com dados: da preparação da base à interpretação dos resultados. Você pode filtrar os projetos pelas ferramentas utilizadas." data-en="These projects show how I work with data, from preparing datasets to interpreting results. Filter by the tools used.">Aqui mostro como trabalho com dados: da preparação da base à interpretação dos resultados. Você pode filtrar os projetos pelas ferramentas utilizadas.</p></div>
 <div class="filters" id="project-skill-filters"><div class="filters-heading"><span data-pt="EXPLORAR POR COMPETÊNCIA" data-en="EXPLORE BY SKILL">EXPLORAR POR COMPETÊNCIA</span><span class="filter-count" id="filter-count" aria-live="polite">4 projetos</span></div><div class="filter-actions" role="group" aria-label="Filtrar projetos por competência"><button type="button" data-filter="all" aria-pressed="true" class="is-active" data-pt="Todos" data-en="All">Todos</button><button type="button" data-filter="powerbi" aria-pressed="false">Power BI</button><button type="button" data-filter="dax" aria-pressed="false">DAX</button><button type="button" data-filter="powerquery" aria-pressed="false">Power Query</button><button type="button" data-filter="python" aria-pressed="false">Python</button><button type="button" data-filter="pandas" aria-pressed="false">Pandas</button><button type="button" data-filter="analysis" aria-pressed="false" data-pt="Análise de Dados" data-en="Data Analysis">Análise de Dados</button><button type="button" data-filter="visualization" aria-pressed="false" data-pt="Visualização" data-en="Visualization">Visualização</button><button type="button" data-filter="machinelearning" aria-pressed="false">Machine Learning</button><button type="button" data-filter="sql" aria-pressed="false">SQL</button></div></div>
 <div id="project-cards" class="project-grid project-grid--three project-grid--four">
-  <article class="project-card featured cup-redesign" data-project-card data-skills="powerbi dax powerquery visualization analysis">
-  <a class="project-cover cup-cover" href="projects/copa-2026-powerbi/index.html" aria-label="Abrir projeto Copa do Mundo 2026">
-    <img class="cup-art" src="assets/world-cup-2026-cover-v17.svg" alt="" aria-hidden="true" loading="lazy">
-    <div class="cover-header"><span data-pt="PROJETO / 01" data-en="PROJECT / 01">PROJETO / 01</span><span>POWER BI + DAX</span></div>
-    <div class="cover-cup-content">
-      <div class="cup-circle">
-        <svg class="cup-trophy-icon" viewBox="0 0 48 76" fill="none" aria-hidden="true" focusable="false">
-          <path d="M15 6c-2 12-2 18 4 26l6 8 6-8c6-8 6-14 4-26-6 5-14 5-20 0Z" fill="#DFF6C0"/>
-          <path d="M17 11c-8-8-13 1-10 12 2 7 7 10 13 11M33 11c8-8 13 1 10 12-2 7-7 10-13 11" stroke="#C4EBA4" stroke-width="4" stroke-linecap="round"/>
-          <path d="M23 39v17l-7 8h18l-7-8V39" fill="#A4E3B1"/>
-          <path d="M12 64h24l3 6H9l3-6Z" fill="#DFF6C0"/>
-          <path d="M24 8c-7 9-7 18 1 32" stroke="#75C9A7" stroke-width="2" opacity=".65"/>
-        </svg>
-        <div><small data-pt="ESTUDO DE CASO" data-en="CASE STUDY">ESTUDO DE CASO</small><strong>WORLD<br>CUP <em>26</em></strong></div>
-      </div>
-      <div class="cup-cover-stats">
-        <span>48 <small data-pt="SELEÇÕES" data-en="TEAMS">SELEÇÕES</small></span>
-        <span>104 <small data-pt="PARTIDAS" data-en="MATCHES">PARTIDAS</small></span>
-        <span>308 <small data-pt="GOLS" data-en="GOALS">GOLS</small></span>
-      </div>
-    </div>
-    <span class="cover-corner" aria-hidden="true">↗</span>
-  </a>
-  <div class="project-body">
-    <div class="project-meta"><span class="number">01 / POWER BI</span><span class="status-chip" data-pt="EM DESENVOLVIMENTO" data-en="IN DEVELOPMENT">EM DESENVOLVIMENTO</span></div>
-    <h3><a href="projects/copa-2026-powerbi/index.html" data-pt="Copa do Mundo 2026 — Análise de Desempenho" data-en="World Cup 2026 — Performance Analysis">Copa do Mundo 2026 — Análise de Desempenho</a></h3>
-    <div class="tag-row">
-      <a href="projects/copa-2026-powerbi/index.html" class="tag-project-link" data-linked-skill="powerbi">Power BI</a>
-      <a href="projects/copa-2026-powerbi/index.html" class="tag-project-link" data-linked-skill="dax">DAX</a>
-      <a href="projects/copa-2026-powerbi/index.html" class="tag-project-link" data-linked-skill="powerquery">Power Query</a>
-      <a href="projects/copa-2026-powerbi/index.html" class="tag-project-link" data-linked-skill="visualization" data-pt="Visualização de Dados" data-en="Data Visualization">Visualização de Dados</a>
-      <a href="projects/copa-2026-powerbi/index.html" class="tag-project-link" data-linked-skill="analysis" data-pt="Análise de Dados" data-en="Data Analysis">Análise de Dados</a>
-    </div>
-    <p data-pt="Organizei os dados de 104 partidas, corrigi inconsistências e criei medidas em DAX para investigar o desempenho das seleções e os padrões do torneio." data-en="I organized data from 104 matches, fixed inconsistencies and built DAX measures to explore team performance and tournament patterns.">Organizei os dados de 104 partidas, corrigi inconsistências e criei medidas em DAX para investigar o desempenho das seleções e os padrões do torneio.</p>
-    <a class="project-cta" href="projects/copa-2026-powerbi/index.html" data-pt="Conhecer o estudo de caso <span aria-hidden='true'>↗</span>" data-en="Explore the case study <span aria-hidden='true'>↗</span>">Conhecer o estudo de caso <span aria-hidden="true">↗</span></a>
-  </div>
-</article>
+  <article class="project-card featured olist-card" data-project-card data-skills="powerbi dax powerquery visualization analysis">
+<a class="project-cover olist-cover" href="projects/olist/index.html" aria-label="Olist — estudo de caso / case study">
+<img class="olist-art" src="assets/olist-cover-v21.svg" alt="" aria-hidden="true">
+<div class="cover-header"><span data-pt="PROJETO / 01" data-en="PROJECT / 01">PROJETO / 01</span><span>POWER BI + DAX</span></div>
+<div class="olist-cover-copy"><small data-pt="ESTUDO DE CASO" data-en="CASE STUDY">ESTUDO DE CASO</small><strong>olist<span>.</span></strong><b data-pt="Vendas e operações" data-en="Sales &amp; operations">Vendas e operações</b><div class="olist-cover-metrics"><div><strong data-pt="~100 mil" data-en="~100k">~100 mil</strong><small data-pt="PEDIDOS NA BASE" data-en="ORDERS IN DATASET">PEDIDOS NA BASE</small></div><div><strong>2016–18</strong><small data-pt="PERÍODO" data-en="PERIOD">PERÍODO</small></div><div><strong>9</strong><small data-pt="ARQUIVOS CSV" data-en="CSV FILES">ARQUIVOS CSV</small></div></div></div><span class="cover-corner" aria-hidden="true">↗</span>
+</a><div class="project-body"><div class="project-meta"><span class="number">01 / POWER BI</span><span class="status-chip" data-pt="EM DESENVOLVIMENTO" data-en="IN DEVELOPMENT">EM DESENVOLVIMENTO</span></div>
+<h3><a href="projects/olist/index.html" data-pt="Desafio Olist — Diagnóstico de vendas e desempenho comercial" data-en="Olist Challenge — Sales and Business Performance Analysis">Desafio Olist — Diagnóstico de vendas e desempenho comercial</a></h3>
+<div class="tag-row"><a href="projects/olist/index.html" class="tag-project-link" data-linked-skill="powerbi" data-pt="Power BI" data-en="Power BI">Power BI</a><a href="projects/olist/index.html" class="tag-project-link" data-linked-skill="dax" data-pt="DAX" data-en="DAX">DAX</a><a href="projects/olist/index.html" class="tag-project-link" data-linked-skill="powerquery" data-pt="Power Query" data-en="Power Query">Power Query</a><a href="projects/olist/index.html" class="tag-project-link" data-linked-skill="visualization" data-pt="Visualização de Dados" data-en="Data Visualization">Visualização de Dados</a><a href="projects/olist/index.html" class="tag-project-link" data-linked-skill="analysis" data-pt="Análise de Negócios" data-en="Business Analytics">Análise de Negócios</a></div>
+<p data-pt="Investigação de vendas, recorrência de clientes, logística e categorias de produtos com dados públicos de e-commerce brasileiro." data-en="An investigation of sales, repeat purchasing, logistics and product categories using public Brazilian e-commerce data.">Investigação de vendas, recorrência de clientes, logística e categorias de produtos com dados públicos de e-commerce brasileiro.</p>
+<a class="project-cta" href="projects/olist/index.html" data-pt="Explorar o estudo de caso ↗" data-en="Explore the case study ↗">Explorar o estudo de caso ↗</a></div></article>
   <article class="project-card" data-project-card data-skills="python pandas analysis visualization"><a class="project-cover idhm-cover" href="projects/idhm-brasil/index.html" aria-label="Abrir projeto IDHM"><div class="cover-header"><span data-pt="PROJETO / 02" data-en="PROJECT / 02">PROJETO / 02</span><span>PYTHON + PANDAS</span></div><div class="idhm-cover-title"><small data-pt="DESENVOLVIMENTO HUMANO" data-en="HUMAN DEVELOPMENT">DESENVOLVIMENTO HUMANO</small><strong>5.565 <span data-pt="municípios" data-en="municipalities">municípios</span></strong><div class="idhm-dimensions"><b>IDHM BRASIL</b><span data-pt="Educação · Renda · Longevidade" data-en="Education · Income · Longevity">Educação · Renda · Longevidade</span></div><div class="idhm-graphic" aria-hidden="true"><div style="height:34%"></div><div style="height:61%"></div><div style="height:93%"></div></div><span>1991 <b>→</b> 2000 <b>→</b> 2010</span></div><span class="cover-corner" aria-hidden="true">↗</span></a><div class="project-body"><div class="project-meta"><span class="number">02 / DATA ANALYTICS</span><span class="status-chip published" data-pt="PUBLICADO" data-en="PUBLISHED">PUBLICADO</span></div><h3><a href="projects/idhm-brasil/index.html" data-pt="IDHM nos Municípios Brasileiros" data-en="Human Development in Brazilian Municipalities">IDHM nos Municípios Brasileiros</a></h3><div class="tag-row"><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="python">Python</a><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="pandas">Pandas</a><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="analysis" data-pt="Análise de Dados" data-en="Data Analysis">Análise de Dados</a><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="visualization" data-pt="Visualização de Dados" data-en="Data Visualization">Visualização de Dados</a></div><p data-pt="Compare como educação, renda e longevidade evoluíram nos municípios brasileiros entre 1991 e 2010." data-en="Explore how education, income and longevity changed across Brazilian municipalities between 1991 and 2010.">Compare como educação, renda e longevidade evoluíram nos municípios brasileiros entre 1991 e 2010.</p><a class="project-cta" href="projects/idhm-brasil/index.html" data-pt="Explorar análise interativa <span aria-hidden='true'>↗</span>" data-en="Explore interactive analysis <span aria-hidden='true'>↗</span>">Explorar análise interativa <span aria-hidden="true">↗</span></a></div></article>
   <article class="project-card" data-project-card data-skills="sql analysis visualization" aria-label="Projeto 03: Alô, Cidade! — análise parcial">
     <a class="project-cover city-cover" href="projects/alo-cidade/index.html" aria-label="Abrir projeto Alô, Cidade!">
@@ -218,7 +191,7 @@
 </div>
 <div class="about-v4-panel">
 <h3 data-en="Applied projects and skills" data-pt="Projetos e competências aplicadas">Projetos e competências aplicadas</h3>
-<ul class="about-v4-list about-v4-project-list"><li><a class="about-project-link" href="projects/idhm-brasil/index.html"><strong data-en="Python and Pandas" data-pt="Python e Pandas">Python e Pandas</strong></a><span data-en="I used data from 1991, 2000 and 2010 to compare human development trends across Brazilian municipalities." data-pt="Usei dados de 1991, 2000 e 2010 para comparar a evolução do desenvolvimento humano nos municípios brasileiros.">Usei dados de 1991, 2000 e 2010 para comparar a evolução do desenvolvimento humano nos municípios brasileiros.</span></li><li><a class="about-project-link" href="projects/copa-2026-powerbi/index.html"><strong data-en="Power BI and DAX" data-pt="Power BI e DAX">Power BI e DAX</strong></a><span data-en="I organized data from 104 World Cup matches and built DAX measures to analyze goals, matches and teams." data-pt="Organizei os dados das 104 partidas da Copa de 2026 e criei medidas em DAX para analisar gols, jogos e seleções.">Organizei os dados das 104 partidas da Copa de 2026 e criei medidas em DAX para analisar gols, jogos e seleções.</span></li><li><a class="about-project-link" href="projects/copa-2026-powerbi/index.html"><strong data-en="Business Intelligence" data-pt="Business Intelligence">Business Intelligence</strong></a><span data-en="At work, I monitor revenue, open orders and lead times to support commercial and operational decisions." data-pt="No trabalho, acompanho faturamento, pedidos em aberto e prazos de atendimento para apoiar decisões comerciais e operacionais.">No trabalho, acompanho faturamento, pedidos em aberto e prazos de atendimento para apoiar decisões comerciais e operacionais.</span></li></ul>
+<ul class="about-v4-list about-v4-project-list"><li><a class="about-project-link" href="projects/idhm-brasil/index.html"><strong data-en="Python and Pandas" data-pt="Python e Pandas">Python e Pandas</strong></a><span data-en="I used data from 1991, 2000 and 2010 to compare human development trends across Brazilian municipalities." data-pt="Usei dados de 1991, 2000 e 2010 para comparar a evolução do desenvolvimento humano nos municípios brasileiros.">Usei dados de 1991, 2000 e 2010 para comparar a evolução do desenvolvimento humano nos municípios brasileiros.</span></li><li><a class="about-project-link" href="projects/olist/index.html"><strong data-en="Power BI and DAX" data-pt="Power BI e DAX">Power BI e DAX</strong></a><span data-en="I am preparing and validating public e-commerce data to build a Power BI model and business metrics." data-pt="Estou preparando e validando dados públicos de e-commerce para construir um modelo no Power BI e indicadores de negócio.">Estou preparando e validando dados públicos de e-commerce para construir um modelo no Power BI e indicadores de negócio.</span></li><li><a class="about-project-link" href="projects/olist/index.html"><strong data-en="Business Intelligence" data-pt="Business Intelligence">Business Intelligence</strong></a><span data-en="At work, I monitor revenue, open orders and lead times to support commercial and operational decisions." data-pt="No trabalho, acompanho faturamento, pedidos em aberto e prazos de atendimento para apoiar decisões comerciais e operacionais.">No trabalho, acompanho faturamento, pedidos em aberto e prazos de atendimento para apoiar decisões comerciais e operacionais.</span></li></ul>
 </div>
 </div>
 </div><div class="about-v4-skills">
@@ -227,12 +200,12 @@
 <a href="projects/idhm-brasil/index.html" title="Ver projeto IDHM">Python</a>
 <a href="projects/idhm-brasil/index.html" title="Ver projeto IDHM">Pandas</a>
 <a href="projects/alo-cidade/index.html" title="Ver projeto Alô, Cidade!">SQL</a>
-<a href="projects/copa-2026-powerbi/index.html" title="Ver projeto Copa 2026">Power BI</a>
-<a href="projects/copa-2026-powerbi/index.html" title="Ver projeto Copa 2026">DAX</a>
-<a href="projects/copa-2026-powerbi/index.html" title="Ver projeto Copa 2026">Power Query</a>
+<a href="projects/olist/index.html" title="Ver projeto Olist">Power BI</a>
+<a href="projects/olist/index.html" title="Ver projeto Olist">DAX</a>
+<a href="projects/olist/index.html" title="Ver projeto Olist">Power Query</a>
 <span>Excel</span>
 <a href="projects/idhm-brasil/index.html" title="Ver projeto IDHM">Data Analytics</a>
-<a href="projects/copa-2026-powerbi/index.html" title="Ver projeto Copa 2026">Business Intelligence</a>
+<a href="projects/olist/index.html" title="Ver projeto Olist">Business Intelligence</a>
 </div>
 </div><div class="about-v4-actions" id="contact">
 <a class="about-v4-cv" data-cv-download="" data-en="Download résumé (PDF) ↓" data-pt="Baixar currículo (PDF) ↓" download="CV_Joao_Felipe_PT.pdf" href="assets/CV_Joao_Felipe_PT.pdf" type="application/pdf">Baixar currículo (PDF) ↓</a>
@@ -247,7 +220,7 @@
 
 <section class="tools-section" id="skills"><div class="container"><div class="section-head"><div><span class="section-number">03 / TOOLKIT</span><h2 data-pt="Competências<span class='dot'>.</span>" data-en="Skills<span class='dot'>.</span>">Competências<span class="dot">.</span></h2></div><p data-pt="Ferramentas que uso nos projetos e no trabalho com indicadores de negócios." data-en="Tools I use in projects and in my day-to-day work with business indicators.">Ferramentas que uso nos projetos e no trabalho com indicadores de negócios.</p></div><div class="tool-grid">
 <a class="tool-project-link" href="projects/idhm-brasil/index.html"><span>01</span><h3>Python &amp; Pandas</h3><p data-pt="Limpeza, transformação e análise" data-en="Cleaning, transformation and analysis">Limpeza, transformação e análise</p><small data-pt="Ver projeto IDHM ↗" data-en="View IDHM project ↗">Ver projeto IDHM ↗</small></a>
-<a class="tool-project-link" href="projects/copa-2026-powerbi/index.html"><span>02</span><h3>Power BI &amp; DAX</h3><p data-pt="Modelagem, KPIs e dashboards" data-en="Modeling, KPIs and dashboards">Modelagem, KPIs e dashboards</p><small data-pt="Ver projeto Copa 2026 ↗" data-en="View World Cup project ↗">Ver projeto Copa 2026 ↗</small></a>
+<a class="tool-project-link" href="projects/olist/index.html"><span>02</span><h3>Power BI &amp; DAX</h3><p data-pt="Modelagem, KPIs e dashboards" data-en="Modeling, KPIs and dashboards">Modelagem, KPIs e dashboards</p><small data-pt="Ver projeto Olist ↗" data-en="View Olist project ↗">Ver projeto Olist ↗</small></a>
 <a class="tool-project-link" href="projects/alo-cidade/index.html"><span>03</span><h3>SQL</h3><p data-pt="Limpeza, auditoria e análise de chamados 156" data-en="Cleaning, auditing and analyzing 156 service requests">Limpeza, auditoria e análise de chamados 156</p><small data-pt="Ver projeto Alô, Cidade! ↗" data-en="View Hello, City! project ↗">Ver projeto Alô, Cidade! ↗</small></a>
 <a class="tool-project-link" href="https://github.com/jfwelias-tech/portfolio-dados" target="_blank" rel="noopener noreferrer"><span>04</span><h3>Git &amp; GitHub</h3><p data-pt="Documentação e versionamento" data-en="Documentation and version control">Documentação e versionamento</p><small data-pt="Ver código no GitHub ↗" data-en="Browse code on GitHub ↗">Ver código no GitHub ↗</small></a>
 </div></div></section>

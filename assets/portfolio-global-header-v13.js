@@ -1,7 +1,7 @@
 /**
  * João Felipe — cabeçalho verdadeiramente único para todo o portfólio.
  * v13: mesma estrutura, mesmos estilos e mesma lógica PT/EN nas três páginas.
- * O Shadow DOM isola os estilos dos CSS independentes do IDHM e da Copa.
+ * O Shadow DOM isola os estilos dos CSS independentes dos estudos de caso.
  * Não modifica o conteúdo nem os scripts dos dashboards.
  */
 (() => {
@@ -116,7 +116,7 @@
       if (notify) {
         // Compatível com o dashboard IDHM e o script dos currículos.
         document.dispatchEvent(new CustomEvent('portfolio-language',{detail:{language:lang}}));
-        // Mantém o estado interno do filtro de skills da home e da página Copa.
+        // Mantém o estado interno do filtro de skills da home e dos estudos de caso.
         proxy.querySelector(`[data-set-language="${lang}"]`).click();
       }
     }
