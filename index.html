@@ -26,6 +26,38 @@
 #project-cards .titanic-card .project-cta { position:static; }
 #project-cards .titanic-card .project-cta::after { content:""; position:absolute; inset:0; cursor:pointer; }
 #project-cards .titanic-card :is(.project-cover,h3 a,.tag-project-link) { position:relative; z-index:1; }
+
+/* Align corresponding card content without fixing the height of translated text. */
+#project-cards .titanic-card h3 { margin-top:0; }
+#project-cards .titanic-tags { margin-bottom:0; }
+@supports (grid-template-rows: subgrid) {
+  @media (min-width:761px) {
+    #project-cards.project-grid--four { row-gap:0; }
+    #project-cards.project-grid--four .project-card {
+      display:grid;
+      grid-template-rows:subgrid;
+      grid-row:span 6;
+      margin-bottom:20px;
+    }
+    #project-cards.project-grid--four .project-cover { grid-row:1; }
+    #project-cards.project-grid--four .project-body {
+      display:grid;
+      grid-template-rows:subgrid;
+      grid-row:2 / span 5;
+      row-gap:0;
+    }
+    #project-cards.project-grid--four .project-body > * { align-self:start; }
+    #project-cards.project-grid--four .project-meta { grid-row:1; }
+    #project-cards.project-grid--four .project-body h3 { grid-row:2; }
+    #project-cards.project-grid--four .tag-row { grid-row:3; }
+    #project-cards.project-grid--four .project-body > p { grid-row:4; }
+    #project-cards.project-grid--four .project-cta {
+      grid-row:5;
+      justify-self:start;
+      margin-top:0;
+    }
+  }
+}
 </style>
 </head>
 <body>
@@ -76,7 +108,7 @@
 <p data-pt="Investigação de vendas, recorrência de clientes, logística e categorias de produtos com dados públicos de e-commerce brasileiro." data-en="An investigation of sales, repeat purchasing, logistics and product categories using public Brazilian e-commerce data.">Investigação de vendas, recorrência de clientes, logística e categorias de produtos com dados públicos de e-commerce brasileiro.</p>
 <a class="project-cta" href="projects/olist/index.html" data-pt="Explorar o estudo de caso ↗" data-en="Explore the case study ↗">Explorar o estudo de caso ↗</a></div></article>
   <article class="project-card" data-project-card data-skills="python pandas analysis visualization"><a class="project-cover idhm-cover" href="projects/idhm-brasil/index.html" aria-label="Abrir projeto IDHM"><div class="cover-header"><span data-pt="PROJETO / 02" data-en="PROJECT / 02">PROJETO / 02</span><span>PYTHON + PANDAS</span></div><div class="idhm-cover-title"><small data-pt="DESENVOLVIMENTO HUMANO" data-en="HUMAN DEVELOPMENT">DESENVOLVIMENTO HUMANO</small><strong>5.565 <span data-pt="municípios" data-en="municipalities">municípios</span></strong><div class="idhm-dimensions"><b>IDHM BRASIL</b><span data-pt="Educação · Renda · Longevidade" data-en="Education · Income · Longevity">Educação · Renda · Longevidade</span></div><div class="idhm-graphic" aria-hidden="true"><div style="height:34%"></div><div style="height:61%"></div><div style="height:93%"></div></div><span>1991 <b>→</b> 2000 <b>→</b> 2010</span></div><span class="cover-corner" aria-hidden="true">↗</span></a><div class="project-body"><div class="project-meta"><span class="number">02 / DATA ANALYTICS</span><span class="status-chip published" data-pt="PUBLICADO" data-en="PUBLISHED">PUBLICADO</span></div><h3><a href="projects/idhm-brasil/index.html" data-pt="IDHM nos Municípios Brasileiros" data-en="Human Development in Brazilian Municipalities">IDHM nos Municípios Brasileiros</a></h3><div class="tag-row"><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="python">Python</a><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="pandas">Pandas</a><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="analysis" data-pt="Análise de Dados" data-en="Data Analysis">Análise de Dados</a><a href="projects/idhm-brasil/index.html" class="tag-project-link" data-linked-skill="visualization" data-pt="Visualização de Dados" data-en="Data Visualization">Visualização de Dados</a></div><p data-pt="Compare como educação, renda e longevidade evoluíram nos municípios brasileiros entre 1991 e 2010." data-en="Explore how education, income and longevity changed across Brazilian municipalities between 1991 and 2010.">Compare como educação, renda e longevidade evoluíram nos municípios brasileiros entre 1991 e 2010.</p><a class="project-cta" href="projects/idhm-brasil/index.html" data-pt="Explorar análise interativa <span aria-hidden='true'>↗</span>" data-en="Explore interactive analysis <span aria-hidden='true'>↗</span>">Explorar análise interativa <span aria-hidden="true">↗</span></a></div></article>
-  <article class="project-card" data-project-card data-skills="sql analysis visualization" aria-label="Projeto 03: Alô, Cidade! — análise parcial">
+  <article class="project-card" data-project-card data-skills="sql analysis visualization" aria-label="Projeto 03: Alô, Cidade!">
     <a class="project-cover city-cover" href="projects/alo-cidade/index.html" aria-label="Abrir projeto Alô, Cidade!">
       <div class="cover-header"><span data-pt="PROJETO / 03" data-en="PROJECT / 03">PROJETO / 03</span><span>MYSQL + SQL</span></div>
       <div class="city-cover-visual" aria-hidden="true"><img src="projects/alo-cidade/assets/heatmap_dia_hora.png" alt="" loading="lazy"></div>
@@ -88,7 +120,7 @@
       <span class="cover-corner" aria-hidden="true">↗</span>
     </a>
     <div class="project-body">
-      <div class="project-meta"><span class="number">03 / SQL + DATA ANALYTICS</span><span class="status-chip" data-pt="EM DESENVOLVIMENTO" data-en="IN DEVELOPMENT">EM DESENVOLVIMENTO</span></div>
+      <div class="project-meta"><span class="number">03 / SQL + DATA ANALYTICS</span><span class="status-chip published" data-pt="PUBLICADO" data-en="PUBLISHED">PUBLICADO</span></div>
       <h3><a href="projects/alo-cidade/index.html" data-pt="Alô, Cidade! — Chamados 156" data-en="Hello, City! — 156 Service Requests">Alô, Cidade! — Chamados 156</a></h3>
       <div class="tag-row">
         <a href="projects/alo-cidade/index.html" class="tag-project-link" data-linked-skill="sql">SQL</a>
@@ -104,8 +136,8 @@
     <div class="project-body">
       <div class="project-meta"><span class="number" data-pt="PROJETO 04 / Machine Learning + IA" data-en="PROJECT 04 / Machine Learning + AI">PROJETO 04 / Machine Learning + IA</span><span class="status-chip" data-pt="PUBLICADO" data-en="PUBLISHED">PUBLICADO</span></div>
       <h3 id="titanic-title"><a href="projects/titanic/index.html" data-pt="Titanic: seu personagem sobreviveria?" data-en="Titanic: would your character survive?">Titanic: seu personagem sobreviveria?</a></h3>
-      <p data-pt="Crie o perfil de um passageiro e descubra sua probabilidade estimada de sobrevivência com análise de dados e Machine Learning." data-en="Create a passenger profile and explore their estimated survival probability through data analysis and Machine Learning.">Crie o perfil de um passageiro e descubra sua probabilidade estimada de sobrevivência com análise de dados e Machine Learning.</p>
       <div class="tag-row titanic-tags" aria-label="Tecnologias / Technologies"><a class="tag-project-link" href="projects/titanic/index.html" data-linked-skill="python">Python</a><a class="tag-project-link" href="projects/titanic/index.html" data-linked-skill="pandas">Pandas</a><a class="tag-project-link" href="projects/titanic/index.html" data-linked-skill="machinelearning">Machine Learning</a><a class="tag-project-link" href="projects/titanic/index.html" data-linked-skill="ia" data-pt="IA" data-en="AI">IA</a></div>
+      <p data-pt="Crie o perfil de um passageiro e descubra sua probabilidade estimada de sobrevivência com análise de dados e Machine Learning." data-en="Create a passenger profile and explore their estimated survival probability through data analysis and Machine Learning.">Crie o perfil de um passageiro e descubra sua probabilidade estimada de sobrevivência com análise de dados e Machine Learning.</p>
       <a class="project-cta" href="projects/titanic/index.html" data-pt="Abrir simulador" data-en="Open simulator">Abrir simulador</a>
     </div>
   </article>
