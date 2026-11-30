@@ -13,7 +13,7 @@ My background includes a master's degree in Development Studies from Uppsala Uni
 | Project | Analytical focus | Tools and methods | Status |
 | --- | --- | --- | --- |
 | **01 · [Olist Challenge](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/)** | Investigate sales, repeat purchasing and logistics using historical Brazilian e-commerce data. | Power BI, Power Query; DAX in development | In development |
-| **02 · [Human Development in Brazil](https://jfwelias-tech.github.io/portfolio-dados/projects/idhm-brasil/)** | Compare education, income and longevity across **5,565 municipalities**, using the 1991, 2000 and 2010 census-based indicators. | Python, pandas, exploratory analysis | Published |
+| **02 · [Human Development in Brazil](https://jfwelias-tech.github.io/portfolio-dados/projects/idhm-brasil/)** | Compare municipal IDHM (1991, 2000, 2010) across **5,565 municipalities**, with a separate national literacy indicator from the 2022 Census. | Python, pandas, exploratory analysis; Codex-assisted code development | Published |
 | **03 · [Alô, Cidade! — Curitiba's 156 Service Requests](https://jfwelias-tech.github.io/portfolio-dados/projects/alo-cidade/)** | Audit duplicate records and investigate demand patterns across **39,451 distinct requests** for municipal services. | SQL, MySQL, CTEs, window functions | Published |
 | **04 · [Titanic — Would Your Character Survive?](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/)** | Compare classification models and explore their estimates through an interactive passenger simulator. | Python, pandas, logistic regression, decision trees | Published |
 
