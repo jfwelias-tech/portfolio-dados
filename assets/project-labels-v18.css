@@ -72,3 +72,30 @@
     font-size:11px;
   }
 }
+
+/* Consistent published badges across project cards. */
+#project-cards .project-meta .status-chip.published {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-width:94px;
+  min-height:32px;
+  padding:7px 12px;
+  border-radius:999px;
+  background:#e5f5eb;
+  color:#176b4c;
+  font-size:12px;
+  line-height:1.2;
+  font-weight:800;
+  letter-spacing:.04em;
+  text-align:center;
+  white-space:nowrap;
+}
+#project-cards .titanic-card .project-meta .status-chip.published {
+  background:#e5f5eb;
+  color:#176b4c;
+}
+@media(max-width:410px) {
+  #project-cards .project-meta .status-chip.published {font-size:11px;}
+}
