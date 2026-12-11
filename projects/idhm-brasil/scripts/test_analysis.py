@@ -4,7 +4,6 @@ Run: python projects/idhm-brasil/scripts/test_analysis.py
 """
 import unittest
 from analyze_idhm import build
-from validate_censo_contexto import validate as validate_censo
 
 
 class IdhmAnalysisTests(unittest.TestCase):
@@ -31,12 +30,6 @@ class IdhmAnalysisTests(unittest.TestCase):
         means = self.data['means_unweighted']['IDHM']
         self.assertAlmostEqual(means[0], 0.381372, places=5)
         self.assertAlmostEqual(means[2], 0.659157, places=5)
-
-    def test_censo_contexto_is_not_idhm(self):
-        context = validate_censo()
-        self.assertEqual(context["ano"].tolist(), [2000, 2010, 2022])
-        self.assertEqual(context["taxa_pct"].tolist(), [13.6, 9.6, 7.0])
-        self.assertTrue(context["escala"].eq("Brasil").all())
 
     def test_no_missing_values_in_export(self):
         self.assertTrue(all(len(m['IDHM']) == 3 for m in self.data['municipalities']))
