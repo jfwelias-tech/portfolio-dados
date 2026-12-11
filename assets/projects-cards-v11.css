@@ -155,68 +155,80 @@
   #project-cards.project-grid--three .project-card {transition:none;}
 }
 
-/* Projeto 03 — Alô, Cidade!: capa baseada no heatmap real, mantendo o grid existente. */
+/* Projeto 03 — Alô, Cidade!: fotografia real do Jardim Botânico ao entardecer.
+   Autor: Eliézer Fernandes / Pexels — uso sob licença gratuita Pexels.
+   Fonte: https://www.pexels.com/photo/curitiba-s-botanical-garden-glasshouse-at-sunset-36213810/
+   A foto permanece em CDN externa para evitar adicionar arquivo binário ao repositório. */
 #project-cards .city-cover {
   position:relative;
   isolation:isolate;
   overflow:hidden;
-  color:#ffffff;
-  background:linear-gradient(135deg,#0c2231 0%,#154963 100%);
+  color:#fff;
+  background:#133249;
 }
+#project-cards .city-cover-photo {
+  position:absolute;
+  inset:0;
+  z-index:0;
+  display:block;
+  background-image:url("https://images.pexels.com/photos/36213810/pexels-photo-36213810.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-position:center 45%;
+  background-size:cover;
+  transition:transform .45s ease;
+}
+#project-cards .city-cover:hover .city-cover-photo {transform:scale(1.035);}
 #project-cards .city-cover::after {
   content:"";
   position:absolute;
   z-index:1;
   inset:0;
-  background:linear-gradient(180deg,rgba(10,28,42,.08) 18%,rgba(7,23,35,.36) 50%,rgba(7,23,35,.98) 100%);
+  background:linear-gradient(180deg,rgba(5,15,27,.35) 0%,rgba(5,15,27,.04) 36%,rgba(5,15,27,.55) 64%,rgba(5,15,27,.89) 100%);
   pointer-events:none;
 }
-#project-cards .city-cover .cover-header {z-index:3;color:#d9f3f4;}
-#project-cards .city-cover-visual {
-  position:absolute;
-  top:90px;
-  left:18px;
-  right:-76px;
-  height:185px;
-  border:1px solid rgba(219,242,247,.22);
-  border-radius:9px;
-  box-shadow:0 8px 28px rgba(0,0,0,.27);
-  overflow:hidden;
-  transform:rotate(-5deg);
-  opacity:.78;
+#project-cards .city-cover .cover-header {
+  position:relative;
+  z-index:3;
+  color:#fff;
+  text-shadow:0 1px 4px rgba(0,0,0,.48);
 }
-#project-cards .city-cover-visual img {width:100%;height:100%;object-fit:cover;display:block;}
 #project-cards .city-cover-content {
   position:absolute;
   z-index:2;
-  left:23px;
-  right:22px;
-  bottom:23px;
+  left:22px;
+  right:18px;
+  bottom:25px;
   display:flex;
   flex-direction:column;
   gap:7px;
 }
 #project-cards .city-cover-content small {
-  color:#aee5e7;
+  color:#f3faf7;
   font-size:10px;
   font-weight:800;
-  letter-spacing:.14em;
+  letter-spacing:.13em;
+  text-shadow:0 1px 3px rgba(0,0,0,.5);
 }
 #project-cards .city-cover-content strong {
   font-family:Manrope,system-ui,sans-serif;
-  font-size:clamp(30px,2.7vw,40px);
+  font-size:clamp(29px,2.6vw,40px);
   line-height:1.07;
   font-weight:800;
-  letter-spacing:-.065em;
+  letter-spacing:-.06em;
+  color:#fff;
+  text-shadow:0 2px 6px rgba(0,0,0,.5);
 }
-#project-cards .city-cover-content strong em {font-style:normal;color:#9ce5d5;}
-#project-cards .city-cover-stat {font-size:11px;font-weight:700;color:#d4e9eb;}
-#project-cards .city-cover .cover-corner {z-index:3;color:#e3fcf6;}
-@media (max-width:1110px) and (min-width:761px) {
-  #project-cards.project-grid--three .project-card:nth-child(3) {
-    grid-column:1 / -1;
-    width:100%;
-    max-width:calc((100% - 20px) / 2);
-    justify-self:center;
-  }
+#project-cards .city-cover-content strong em {font-style:normal;color:#a4f2da;}
+#project-cards .city-cover-stat {
+  font-size:clamp(11px,.95vw,14px);
+  line-height:1.42;
+  max-width:310px;
+  font-weight:750;
+  color:#fff;
+  text-wrap:pretty;
+  text-shadow:0 1px 4px rgba(0,0,0,.6);
+}
+#project-cards .city-cover .cover-corner{position:absolute;z-index:3;color:#fff;}
+@media(max-width:760px){
+ #project-cards .city-cover-content{left:20px;right:18px;bottom:22px;}
+ #project-cards .city-cover-stat{max-width:280px;}
 }
