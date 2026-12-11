@@ -148,7 +148,7 @@ The heatmap query uses **CTEs, JOIN and date/time functions** to divide hourly r
 
 ![Average daily requests by weekday](assets/media_por_dia_semana.png)
 
-Thursday had the largest average (**1,634.25 requests per observed Thursday**); Sunday the smallest (**594.75**). Average daily weekday volume was approximately **2.09 times** weekend volume.
+Thursday had the largest average (**1,634.25 requests per observed Thursday**), while Sunday had the smallest (**594.75**). Average daily weekday volume was approximately **2.09 times** weekend volume.
 
 ### 3.3 Weekday × hour heatmap
 
@@ -177,7 +177,7 @@ Filtering `SUBDIVISAO = 'Morcegos'` found **97 records representing 95 distinct 
 | Evening (18:00–23:59) | 26 | 27.4% |
 | **Total** | **95** | **~100%** |
 
-The busiest individual hour was **9 a.m. (11 requests)**. The recorded time refers to when the request was logged, **not necessarily when the bat was sighted**.
+The busiest individual hour was **9 a.m., with 11 requests**. The recorded time refers to when the request was logged, **not necessarily when the bat was sighted**.
 
 #### Normalized geographic comparison
 
