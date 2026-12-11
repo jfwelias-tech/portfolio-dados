@@ -1,6 +1,6 @@
 # Registro técnico — versão 0.1
 
-**Etapas executadas:** exportação dos dados para análise local; inspeção de 21 colunas; perfil de qualidade; investigação de repetição dos identificadores; comparação de classificações e respostas; validação de datas; identificação de espaços extras em `HORARIO`; consultas temporal e semanal; exportação de agregado do heatmap; validação de soma de 39.451 solicitações.
+**Etapas executadas:** exportação dos dados para análise local; inspeção de 21 colunas; perfil de qualidade; investigação de repetição dos identificadores; comparação de classificações e respostas; validação de datas; identificação de espaços extras em `HORARIO`; consultas temporais e semanais; exportação de agregado do heatmap; validação de soma de 39.451 solicitações.
 
 ## Números conferidos
 
@@ -25,7 +25,7 @@
 - **Granularidade:** utilizar solicitações distintas nas métricas de demanda temporal.
 - **Versionamento:** manter diferentes respostas e informações de órgão para investigações administrativas; não eliminar todas as repetições indiscriminadamente.
 - **Qualidade:** preparar datas e horários em SQL sem alterar a tabela original.
-- **Visualização:** preencher com zero a combinação sábado 04h que não possui observações no agregado; utilizar médias por dia observado para comparar dias da semana.
+- **Visualização:** preencher com zero a combinação sábado às 04h que não possui observações no agregado; utilizar médias por dia observado para comparar dias da semana.
 - **Pendente:** investigar caracteres incorretos e acentuação antes de padronizar categorias.
 - **Limitações:** intervalo curto; dados descritivos; sem prova de causalidade nem avaliação de capacidade de atendimento.
 - **Próximas investigações:** assuntos, subdivisões, bairros/regionais e registros relacionados a morcegos. Não tratá-los como conclusões até a validação SQL.
