@@ -172,7 +172,7 @@ A **hora de maior volume foi 10h**, com **3.520 solicitações** no período. En
 | Sexta-feira | 5.645 | 4 | 1.411,25 |
 | Sábado | 3.260 | 4 | 815,00 |
 
-A maior média diária ocorreu **às quintas-feiras (1.634,25)** e a menor **aos domingos (594,75)**. Considerando a frequência de dias úteis e fins de semana na amostra, a média diária dos dias úteis foi aproximadamente **2,09 vezes** a dos fins de semana.
+A maior média diária ocorreu **nas quintas-feiras (1.634,25)** e a menor **nos domingos (594,75)**. Considerando a frequência de dias úteis e fins de semana na amostra, a média diária dos dias úteis foi aproximadamente **2,09 vezes** a dos fins de semana.
 
 ### 3.3 O mapa de calor revela janelas de maior concentração
 
@@ -180,7 +180,7 @@ A maior média diária ocorreu **às quintas-feiras (1.634,25)** e a menor **aos
 
 O maior pico médio foi **segunda-feira, às 10h (147,2 solicitações por segunda-feira observada)**. A **quinta-feira às 11h (146,25)** apresentou valor muito próximo. O mapa utiliza a média por dia observado, e não os totais brutos.
 
-### 3.4 🦇 Descoberta específica: Distribuição de Morcegos na Cidade
+### 3.4 🦇 Descoberta específica: distribuição de solicitações sobre morcegos na cidade
 
 A consulta `SUBDIVISAO = 'Morcegos'` encontrou **97 registros e 95 solicitações distintas**, em **47 bairros**. Destas, **46 (48,4%)** pertencem à **Regional Matriz**, contra uma participação da Matriz de **20,9%** no total de protocolos da Central 156. Esse contraste indica concentração relativa dos registros, não maior presença comprovada de animais ou doenças.
 
@@ -205,7 +205,7 @@ O maior volume em uma hora foi registrado às **09h (11 solicitações)**. `HORA
 
 #### Comparação territorial normalizada
 
-Na Regional Matriz, houve aproximadamente **5,59 solicitações sobre morcegos por mil protocolos do 156**, contra **1,57 por mil nas demais regionais juntas** — uma frequência relativa cerca de **3,6 vezes maior**. A comparação utiliza o total de solicitações do serviço 156 como denominador, **não a população residente**; portanto não mede a quantidade de morcegos, a exposição de moradores ou a incidência de doenças.
+Na Regional Matriz, houve aproximadamente **5,59 solicitações sobre morcegos por mil protocolos do 156**, contra **1,57 por mil nas demais regionais juntas** — uma frequência relativa cerca de **3,6 vezes maior**. A comparação utiliza o total de solicitações do serviço 156 como denominador, **não a população residente**; portanto, não mede a quantidade de morcegos, a exposição de moradores ou a incidência de doenças.
 
 #### Saúde pública e convivência com a natureza
 
