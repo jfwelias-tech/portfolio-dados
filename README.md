@@ -6,7 +6,7 @@
 
 I work in business administration and Business Intelligence, using sales, orders and production indicators to support everyday decisions. This portfolio brings that experience together with my studies in Data Science through projects in data quality, exploratory analysis, visualization and predictive modeling.
 
-My background includes a master's degree in Development Studies from Uppsala University, a bachelor's degree in International Relations from PUC-SP, and Data Analytics training at HARVE (94 hours). I am currently studying Data Science.
+My background includes a master's degree in Development Studies from Uppsala University, a bachelor's degree in International Relations from PUC-SP, and Data Analytics training at Harve Escola de Tecnologia (94 hours). I am currently studying Data Science.
 
 ## Featured projects
 
