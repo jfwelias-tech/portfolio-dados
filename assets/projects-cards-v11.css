@@ -155,10 +155,8 @@
   #project-cards.project-grid--three .project-card {transition:none;}
 }
 
-/* Projeto 03 — Alô, Cidade!: fotografia real do Jardim Botânico ao entardecer.
-   Autor: Eliézer Fernandes / Pexels — uso sob licença gratuita Pexels.
-   Fonte: https://www.pexels.com/photo/curitiba-s-botanical-garden-glasshouse-at-sunset-36213810/
-   A foto permanece em CDN externa para evitar adicionar arquivo binário ao repositório. */
+/* Projeto 03 — Alô, Cidade!: capa inspirada na arte aprovada.
+   A imagem digital está incorporada em assets/alo-cidade-sunset-image.css. */
 #project-cards .city-cover {
   position:relative;
   isolation:isolate;
@@ -171,7 +169,7 @@
   inset:0;
   z-index:0;
   display:block;
-  background-image:url("https://images.pexels.com/photos/36213810/pexels-photo-36213810.jpeg?auto=compress&cs=tinysrgb&w=1200");
+  background-image:none; /* A imagem local é aplicada pela folha de estilos seguinte. */
   background-position:center 45%;
   background-size:cover;
   transition:transform .45s ease;
