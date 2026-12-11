@@ -121,11 +121,11 @@
 }
 @media (max-width: 760px) {
   #project-cards .idhm-cover::after {
-    right: 1px;
+    right: 17px;
     top: 53px;
     width: 77%;
     height: calc(100% - 63px);
-    background-position: right bottom;
+    background-position: center center;
     opacity: 1;
   }
   #project-cards .idhm-cover-title { top: 78px; left: 23px; }
