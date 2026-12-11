@@ -23,13 +23,13 @@
   content: "";
   position: absolute;
   z-index: 1;
-  right: 5px;
-  top: 43px;
-  width: min(75%, 320px);
-  height: calc(100% - 53px);
+  right: 24px;
+  top: 46px;
+  width: min(78%, 328px);
+  height: calc(100% - 58px);
   /* Crisp transparent Brazil illustration, derived from the approved cover. */
   background-image: url("./idhm-brazil-map-crisp.webp");
-  background-position: right bottom;
+  background-position: center center;
   background-repeat: no-repeat;
   background-size: auto 100%;
   pointer-events: none;
