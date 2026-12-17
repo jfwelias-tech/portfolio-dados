@@ -1,0 +1,12 @@
+/* Projeto 06 — Summer's Last Days. Scoped to the new card. */
+#project-cards .summer-cover {position:relative;isolation:isolate;overflow:hidden;background:#75a890;color:#fff}
+#project-cards .summer-cover img {display:block;width:100%;height:100%;object-fit:cover;image-rendering:auto;transition:transform .35s ease}
+#project-cards .summer-cover:hover img {transform:scale(1.035)}
+#project-cards .summer-cover:after {content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,31,29,.6),transparent 40%,rgba(12,31,29,.18));pointer-events:none}
+#project-cards .summer-cover .cover-header {color:white;text-shadow:0 1px 5px #123;}
+#project-cards .summer-card .summer-tag {appearance:none;border:1px solid #d8e5df;background:#f4faf6;color:#255b4c;border-radius:4px;padding:5px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer;line-height:1.3}
+#project-cards .summer-card .summer-tag:hover,#project-cards .summer-card .summer-tag:focus-visible {color:#0c503a;border-color:#74ad95;background:#e6f5ee;outline-offset:2px}
+#project-cards .summer-card .project-meta .status-chip {background:#fff0c5;color:#825b12}
+#project-cards .summer-card .project-cta {color:#146344}
+@media(min-width:761px){#project-cards.project-grid--four .summer-card {grid-column:2}}
+@media(max-width:760px){#project-cards.project-grid--four .summer-card{grid-column:auto}}
