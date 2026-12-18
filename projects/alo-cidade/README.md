@@ -1,17 +1,19 @@
 # Alô, Cidade! — O que os Chamados 156 Revelam
 
 **Projeto 03 · SQL / MySQL · Qualidade de dados · Análise exploratória**  
-**Versão 0.2 — resultados parciais | Em desenvolvimento** · [English version](README.en.md)
+**Em desenvolvimento · v0.2** · Atualizado em 18/12/2026 · [English version](README.en.md)
 
-> **Pergunta central:** o que os registros da Central 156 de Curitiba revelam sobre os padrões de demanda municipal, e quais cuidados com a qualidade dos dados são necessários para uma análise confiável?
+> **Pergunta central:** o que as solicitações de serviço registradas pela Central 156 revelam neste período, e quais cuidados com a qualidade dos dados são necessários?
 
 | Registros | Solicitações distintas | Variáveis | Recorte observado |
 |---:|---:|---:|---|
 | **41.490** | **39.451** | **21** | **01/04/2024 a 01/05/2024** |
 
-**Navegação:** [Índice visual](index.html#indice) · [1. O problema](#1-o-problema--the-problem) · [2. O processo](#2-a-solução-e-o-processo--the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL avançado](index.html#sql-examples) · [3. Resultados](#3-resultados-e-visualização--the-results) · [3.4 Morcegos](index.html#bats-findings)
+**Navegação:** [Resumo executivo](index.html#executive-summary) · [Índice visual](index.html#indice) · [1. O problema](#1-o-problema--the-problem) · [2. O processo](#2-a-solução-e-o-processo--the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL avançado](index.html#sql-examples) · [3. Resultados](#3-resultados-e-visualização--the-results) · [3.4 Morcegos](index.html#bats-findings)
 
 ---
+
+**Escopo:** a base aberta do SIAC 156 contém solicitações de serviço com protocolo. As 39.451 solicitações distintas referem-se apenas ao arquivo e ao período de 01/04 a 01/05/2024 analisados. A Central 156 também atende pedidos de informação e outros contatos; este recorte não representa todos os seus atendimentos nem a demanda municipal total. [Conjunto de dados oficial](https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe?chave=0D5A7B06-3940-4BE9-876E-BC8F23E96530).
 
 ## 1. O problema | THE PROBLEM
 
@@ -20,6 +22,8 @@ A Central 156 de Curitiba recebe e registra diferentes demandas relacionadas a s
 Antes de construir indicadores, é necessário identificar a unidade de análise: **cada linha representa um registro**, mas uma solicitação pode aparecer em múltiplas linhas. Comparar volume de registros com volume de solicitações sem essa distinção pode distorcer conclusões.
 
 **Objetivos desta etapa:** validar estrutura e qualidade dos dados, definir a contagem por solicitação e investigar a distribuição temporal dos atendimentos. As análises por assunto, órgão e território serão aprofundadas nas próximas versões; a investigação específica sobre morcegos já integra os resultados.
+
+**Alterações (v0.2, 18/12/2026):** status alinhado ao portfólio; resumo executivo e escopo da base adicionados à página do projeto.
 
 **Fonte dos dados:** https://156.curitiba.pr.gov.br/Estatistica/Saiba-sobre-os-dados-de-atendimento-da-central-156
 
