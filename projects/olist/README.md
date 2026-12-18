@@ -1,21 +1,31 @@
-# Projeto 01 | Desafio Olist — Diagnóstico de vendas e desempenho comercial
+# Projeto 01 | Desafio Olist
 
-**Status:** em desenvolvimento.
+**Status:** publicado · Power BI, Power Query e DAX.
 
-Estudo de caso inspirado no desafio acadêmico de consultoria simulada da Harve Escola de Tecnologia. Não representa um contrato real com a Olist.
+[Estudo de caso no portfólio](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/) · [Apresentação em PDF](../../downloads/Desafio_Olist_Resultados_PowerBI_PT.pdf) · [Baixar o arquivo Power BI pelo site](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/#results)
 
-[Estudo de caso PT/EN](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/)
+O download do PBIX é montado no navegador a partir de sete partes armazenadas em `downloads/`, pois o conector de publicação limita o tamanho de cada envio. Tamanho final: 61.223.967 bytes; SHA-256: `f09b3d8c03b62ea81839d6f37219b4f1597a4de1307b9cfb239208a847acd370`.
 
-## 1. O problema
-Investigar vendas, recorrência, logística, satisfação e categorias. A hipótese de queda nas vendas será testada.
+Estudo acadêmico independente, inspirado em uma simulação de consultoria da Harve Escola de Tecnologia. Não foi contratado pela Olist e não descreve sua operação atual.
 
-## 2. A solução e o processo
-- [Fonte original: Olist/Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce). Aproximadamente 100 mil pedidos de 2016–2018. Registrar versão, licença e condições de redistribuição antes de publicar dados.
-- Nove arquivos CSV importados no Power BI; análise inicial de 1.000 linhas.
-- Conversões monetárias refeitas com en-US nos campos `price`, `freight_value` e `payment_value`; conciliação integral pendente.
-- Pendências: CEPs, coordenadas, timestamps, chaves, granularidades e totais. Modelo dimensional e DAX em desenvolvimento.
+## O desafio
 
-## 3. Resultados e visualização
-A publicar após auditoria e construção do dashboard. Não há resultados financeiros validados nesta versão.
+Investigar o desempenho comercial, os meios de pagamento, a recorrência de clientes, os atrasos de entrega, a satisfação e as categorias de produtos em dados históricos públicos.
 
-**EN:** Academic-inspired BI case study in development; data profiling and monetary locale corrections performed, full validation and reporting pending.
+## Dados e método
+
+Fonte: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), aproximadamente 100 mil pedidos de 2016 a 2018, em nove CSVs. Os dados originais não são redistribuídos aqui.
+
+1. Importação e tratamento no Power Query, incluindo correção de números monetários com localidade en-US.
+2. Revisão de chaves e granularidade, tabela calendário e medidas DAX.
+3. Checagem de filtros, período, contagens distintas e agregações.
+4. Construção de oito páginas e apresentação com cores suaves, hierarquia visual e casos relevantes em destaque.
+
+## Principais achados e hipóteses
+
+- A recompra corresponde a cerca de 3% dos clientes. A segmentação RFM ajuda a priorizar ações de retenção.
+- No fim do período, o valor pago via crédito diminui e a participação do débito cresce. Propõe-se investigar aprovações e recusas do cartão nos três últimos meses; a base não prova uma falha do processador.
+- Alguns estados combinam mais atrasos e avaliações menores. A associação não estabelece causalidade.
+- Beleza e Saúde lidera em valor de vendas; Cama, Mesa e Banho em volume de itens.
+
+O PDF está em português. A página do portfólio tem versão em inglês; os prints do painel e o arquivo PBIX permanecem em português.
