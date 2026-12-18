@@ -107,7 +107,7 @@ footer{padding:36px 0;border-top:1px solid var(--stroke);color:var(--muted);font
 @media(max-width:450px){.data-checklist-items li{flex-wrap:wrap}.data-checklist-state{margin-left:36px}}
 
 /* Summary is the first content section and adapts to narrow screens. */
-.executive-summary{padding-top:38px}.executive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.executive-grid .panel{margin:0}.executive-grid h3{color:var(--aqua)}.executive-action,.executive-limit{padding:15px 19px;border-radius:10px;line-height:1.65}.executive-action{background:#173c3c;margin:20px 0 10px}.executive-limit{background:#202d40;margin:0;color:#d6e2ed}@media(max-width:760px){.executive-grid{grid-template-columns:1fr}}
+.executive-summary{padding-top:38px}.executive-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.executive-grid .panel{margin:0}.executive-grid h3{color:var(--aqua)}@media(max-width:760px){.executive-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="assets/layout-v2.css?v=2">
 </head>
@@ -124,10 +124,6 @@ footer{padding:36px 0;border-top:1px solid var(--stroke);color:var(--muted);font
     <article class="panel"><h3 data-lang="pt">Respostas que variam</h3><h3 data-lang="en">Responses can vary</h3><p data-lang="pt">Em 1.664 protocolos repetidos, a resposta final difere entre linhas; essas versões merecem ser preservadas.</p><p data-lang="en">Among repeated request IDs, 1,664 have differing final responses across rows; these versions should be preserved.</p></article>
     <article class="panel"><h3 data-lang="pt">Pico horário observado</h3><h3 data-lang="en">Observed hourly peak</h3><p data-lang="pt">Segunda-feira às 10h teve a maior média no recorte: 147,2 solicitações por segunda-feira observada.</p><p data-lang="en">Monday at 10 a.m. had the highest average in this window: 147.2 requests per observed Monday.</p></article>
   </div>
-  <p class="executive-action" data-lang="pt"><strong>Recomendação:</strong> usar protocolos distintos nas análises de volume e manter as versões de resposta para auditoria.</p>
-  <p class="executive-action" data-lang="en"><strong>Recommendation:</strong> use distinct request IDs for volume analysis and retain response versions for auditing.</p>
-  <p class="executive-limit" data-lang="pt"><strong>Limite:</strong> a amostra cobre apenas 01/04 a 01/05/2024, incluindo um feriado; os padrões não representam o ano inteiro nem todos os atendimentos da Central 156.</p>
-  <p class="executive-limit" data-lang="en"><strong>Limit:</strong> the sample spans only Apr 1–May 1, 2024, including a public holiday; patterns do not represent the full year or all contacts with the 156 service.</p>
 </section>
 <section id="indice"><div class="num" data-pt="00 / ÍNDICE" data-en="00 / INDEX">00 / ÍNDICE</div>
 <h2 class="section-title"><span data-pt="Índice do projeto" data-en="Project index">Índice do projeto</span></h2>
