@@ -44,3 +44,14 @@
 .olist-gallery img{display:block;width:100%;aspect-ratio:1260/710;object-fit:contain;border-radius:7px;background:#fbf7ef}
 .olist-gallery figcaption{padding:12px 7px 4px;color:#173a4d;font-weight:800;font-size:14px}
 @media(max-width:700px){.olist-steps,.olist-gallery{grid-template-columns:1fr}.olist-downloads{display:grid}.olist-gallery{gap:14px}}
+
+.olist-hero .olist-ai-note{margin:20px 0 0;padding:14px 16px;border-left:3px solid #66d5cc;border-radius:0 8px 8px 0;background:#143346;color:#d8edf1;font-size:13px;line-height:1.6}
+.olist-topic-title{display:flex;align-items:center;gap:10px}
+.olist-topic-emoji{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:0 0 32px;border-radius:9px;background:#e9f6f5;font-size:18px;line-height:1}
+.olist-dax-intro{margin:34px 0 18px}
+.olist-dax-intro h3{font-size:25px;color:#153a4b;margin:8px 0}
+.olist-dax-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:20px}
+.olist-dax-card h4{font-size:17px;color:#173a4d;margin:0 0 14px}
+.olist-dax-card pre{background:#102c3e;color:#e5f7fa;border-radius:10px;padding:17px;overflow-x:auto;font:13px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre;tab-size:4}
+.olist-dax-card p{font-size:14px}
+@media(max-width:700px){.olist-dax-grid{grid-template-columns:1fr}.olist-topic-emoji{width:30px;height:30px;flex-basis:30px}}
