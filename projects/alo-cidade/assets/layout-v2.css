@@ -152,8 +152,6 @@ html[lang="pt-BR"] [data-lang="en"],html[lang="en"] [data-lang="pt"]{display:non
 .hero .wrap{position:relative}
 .hero-night-photo{position:absolute;top:0;right:0;width:31%;aspect-ratio:1.5;margin:0;overflow:hidden;border-radius:18px;border:1px solid #55738a;background:#1a3147;box-shadow:0 18px 35px rgba(0,0,0,.22)}
 .hero-night-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
-.hero-night-photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:9px 12px;background:linear-gradient(transparent,rgba(4,18,32,.88));color:#e3edf5;font-size:.67rem;line-height:1.35}
-.hero-night-photo figcaption a{color:#e3edf5;text-decoration:underline}
 .hero .eyebrow,.hero h1,.hero .subtitle{max-width:66%}
 @media(max-width:1100px){
  .hero .eyebrow,.hero h1,.hero .subtitle{max-width:none}
