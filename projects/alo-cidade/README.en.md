@@ -201,6 +201,10 @@ These records may help municipal teams assess where preventive guidance could be
 
 This dataset covers **Apr 1–May 1, 2024** only. Results are descriptive, not causal, and cannot establish yearly patterns or operating performance. Further topic, agency and geographic analyses are planned as next steps.
 
+### Cover image credit
+
+Night photograph of Curitiba Botanical Garden: [SamirNosteb, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JardimBotanicoCuritibaNoite.3.JPG), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The image is displayed with a crop.
+
 ---
 
 [Project webpage](index.html) · [SQL scripts](sql/README.md) · [Data dictionary (PT)](docs/dicionario_dados.md) · [Technical notes (PT)](docs/registro_etapas.md)
