@@ -38,12 +38,17 @@ pre{background:#0a1a2d;color:#daeafa;border:1px solid #294764;border-radius:13px
 footer{color:#5c7185;border-top:1px solid #dbe6ee}
 footer a{color:#1b6981}
 .toc-intro{margin:0 0 17px;color:#536b81}
-.toc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
-.toc-entry{display:flex;flex-direction:column;gap:6px;text-decoration:none;min-height:118px;padding:18px;background:#f7fbff;border:1px solid #d8e6f2;border-radius:15px;transition:transform .16s,border-color .16s,box-shadow .16s}
-.toc-entry:hover{transform:translateY(-2px);border-color:#9dcbbd;box-shadow:0 9px 18px rgba(15,65,80,.08)}
-.toc-entry .toc-number{font-size:.8rem;color:#198475;font-weight:800;letter-spacing:.08em}
-.toc-entry strong{color:#1b3854;font-size:1rem;line-height:1.32}
-.toc-entry small{color:#687e91;line-height:1.4;font-size:.78rem}
+.toc-list{list-style:none;padding:0;margin:16px 0 0}
+.toc-list li{margin:0;border-bottom:1px solid #e0e9ef}
+.toc-list li:last-child{border-bottom:0}
+.toc-entry{display:grid;grid-template-columns:3.2rem 1fr;column-gap:10px;align-items:baseline;padding:10px 6px;text-decoration:none;border-radius:6px;transition:background-color .16s}
+.toc-entry:hover{background:#edf6f5}
+.toc-entry:focus-visible{outline:2px solid #168979;outline-offset:2px}
+.toc-entry .toc-number{grid-row:1 / span 2;color:#198475;font-size:.88rem;font-weight:800;font-variant-numeric:tabular-nums}
+.toc-entry strong{color:#1b3854;font-size:1rem;line-height:1.4}
+.toc-entry:hover strong{text-decoration:underline;text-underline-offset:3px}
+.toc-entry small{grid-column:2;color:#687e91;line-height:1.4;font-size:.82rem}
+.toc-subentry .toc-entry{padding-left:30px}
 .study-subtitle{font-size:1.37rem;line-height:1.3;margin:31px 0 12px;color:#143b58}
 .study-subtitle .section-index{color:#148779;margin-right:8px}
 .audit-lead{margin:0 0 20px;color:#566e83;max-width:900px}
@@ -113,7 +118,6 @@ footer a{color:#1b6981}
 .bat-resources a:hover{color:#124866;background:#eef7fb}
 #results .panel{background:#f8fafc}
 @media(max-width:950px){
- .toc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .result-layout{grid-template-columns:1fr}
  .result-kpis{display:grid;grid-template-columns:repeat(2,1fr)}
  .result-layout figure img{max-height:none}
@@ -122,7 +126,6 @@ footer a{color:#1b6981}
  .wrap{width:calc(100% - 28px)}
  main.wrap{padding-top:18px}
  main>section{padding:24px 18px}
- .toc-grid{grid-template-columns:1fr}
  .audit-head{display:none}
  .audit-row{grid-template-columns:1fr}
  .audit-left{border-right:0;border-bottom:1px solid #dce6ee}
