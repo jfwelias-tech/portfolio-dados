@@ -227,6 +227,10 @@ Os resultados descrevem o **intervalo de 01/04 a 01/05/2024**. Não demonstram, 
 
 **Próximos passos:** aprofundar os assuntos mais frequentes, comparar a distribuição territorial por categorias e estudar os órgãos responsáveis, com validação em SQL.
 
+### Crédito da imagem da capa
+
+Foto do Jardim Botânico de Curitiba à noite: [SamirNosteb, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:JardimBotanicoCuritibaNoite.3.JPG), sob a licença [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). A imagem é exibida com recorte.
+
 ---
 
 [Ver apresentação do projeto](index.html) · [Consultas SQL](sql/README.md) · [Dicionário de dados](docs/dicionario_dados.md) · [Resumo técnico](docs/registro_etapas.md)
