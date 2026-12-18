@@ -1,23 +1,27 @@
 # Hello, City! — What the City's 156 Service Requests Reveal
 
 **Project 03 · SQL / MySQL · Data Quality · Exploratory Data Analysis**  
-**Version 0.2 — preliminary findings | Work in progress** · [Português](README.md)
+**In progress · v0.2** · Updated Dec 18, 2026 · [Português](README.md)
 
-> **Main question:** What do Curitiba's 156 municipal service records reveal about service demand patterns, and what data-quality precautions are needed to analyze them reliably?
+> **Main question:** What do the service requests recorded by Curitiba’s 156 service reveal in this period, and what data-quality precautions are needed?
 
 | Records | Distinct requests | Variables | Observed period |
 |---:|---:|---:|---|
 | **41,490** | **39,451** | **21** | **Apr 1–May 1, 2024** |
 
-**Navigation:** [Visual index](index.html#indice) · [1. The Problem](#1-the-problem) · [2. The Approach](#2-the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL code](index.html#sql-examples) · [3. Results](#3-the-results) · [3.4 Bat case study](index.html#bats-findings)
+**Navigation:** [Executive summary](index.html#executive-summary) · [Visual index](index.html#indice) · [1. The Problem](#1-the-problem) · [2. The Approach](#2-the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL code](index.html#sql-examples) · [3. Results](#3-the-results) · [3.4 Bat case study](index.html#bats-findings)
 
 ---
 
+**Scope:** This SIAC 156 open dataset contains service requests with request IDs. The 39,451 distinct requests refer only to the analyzed file and Apr 1–May 1, 2024 window. The 156 service also handles information requests and other contacts; this subset does not represent all contacts with the service or total municipal demand. [Official dataset](https://dadosabertos.curitiba.pr.gov.br/conjuntodado/detalhe?chave=0D5A7B06-3940-4BE9-876E-BC8F23E96530).
+ 
 ## 1. The Problem
 
 Curitiba's 156 municipal service channel logs requests, complaints, reports and other citizen inquiries. Studying these records may help identify **when** people submit requests and, in future stages, **which topics** and **locations** dominate. But the unit of analysis must first be understood: one request ID can appear in multiple rows.
 
 This first release covers structural and quality checks, record granularity, and temporal patterns. Further analyses by topic, municipal department and geography are planned; the specific bat-related case study is already presented in the findings.
+
+**Changelog (v0.2, Dec 18, 2026):** status aligned with the portfolio; executive summary and dataset scope added to the project page.
 
 **Data source:** https://156.curitiba.pr.gov.br/Estatistica/Saiba-sobre-os-dados-de-atendimento-da-central-156
 
