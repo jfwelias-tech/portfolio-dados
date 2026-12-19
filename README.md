@@ -1,36 +1,32 @@
 # João Felipe | Data Analytics & Business Intelligence
 
-**Business experience applied to data analysis, visualization and decision-making.**
+I turn business questions into reliable indicators, dashboards and analyses. In my administrative and BI work, I use sales, order and production data to support decisions. This portfolio shows how I approach data quality, SQL analysis, visualization and predictive modeling.
 
-[Explore the portfolio — PT / EN](https://jfwelias-tech.github.io/portfolio-dados/) · [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) · [Résumé — EN](https://jfwelias-tech.github.io/portfolio-dados/assets/CV_Joao_Felipe_EN.pdf) · [Currículo — PT](https://jfwelias-tech.github.io/portfolio-dados/assets/CV_Joao_Felipe_PT.pdf)
+[Explore the portfolio (PT / EN)](https://jfwelias-tech.github.io/portfolio-dados/) · [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) · [Résumé (EN)](assets/CV_Joao_Felipe_EN.pdf) · [Currículo (PT)](assets/CV_Joao_Felipe_PT.pdf)
 
-I work in business administration and Business Intelligence, using sales, orders and production indicators to support everyday decisions. This portfolio brings that experience together with my studies in Data Science through projects in data quality, exploratory analysis, visualization and predictive modeling.
+## Selected data projects
 
-My background includes a master's degree in Development Studies from Uppsala University, a bachelor's degree in International Relations from PUC-SP, and Data Analytics training at Harve Escola de Tecnologia (94 hours). I am currently studying Data Science.
+| Project | Question and result | Evidence of work |
+| --- | --- | --- |
+| **01 · [Olist: sales and operations](projects/olist/README.md)** | Analyzed historical e-commerce orders, payment methods, repeat purchases and delivery performance; produced an eight-page Power BI report. | [Case study](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/) · [PDF (EN)](downloads/Olist_Challenge_PowerBI_Results_EN.pdf) · [PDF (PT)](downloads/Desafio_Olist_Resultados_PowerBI_PT.pdf) · PBIX download on the case-study page |
+| **02 · [Municipal IDHM in Brazil](projects/idhm-brasil/README.en.md)** | Compared 5,565 municipalities in 1991, 2000 and 2010, with checks on coverage, keys and index values. | [Interactive dashboard](https://jfwelias-tech.github.io/portfolio-dados/projects/idhm-brasil/) · [Python analysis](projects/idhm-brasil/scripts/analyze_idhm.py) |
+| **03 · [Alô, Cidade! — Curitiba 156](projects/alo-cidade/README.en.md)** | Distinguished 41,490 records from 39,451 distinct service requests before analyzing temporal and geographic patterns. | [Case study](https://jfwelias-tech.github.io/portfolio-dados/projects/alo-cidade/) · [SQL scripts and validation status](projects/alo-cidade/sql/README.md) |
+| **04 · [Titanic passenger simulator](projects/titanic/README.md)** | Compared logistic regression and a decision tree; the selected tree reached 76.5% accuracy on a held-out test set. | [Notebook](Projeto_04_Titanic_Machine_Learning.ipynb) · [Interactive explanation](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/) |
 
-## Featured projects
+The **Olist** project is an independent academic case study based on historical public data. It was not commissioned by Olist and does not describe its current operations. The **Alô, Cidade!** case study is published; its documentation identifies analyses still in progress and queries validated on a local CSV copy rather than the original MySQL server.
 
-| Project | Analytical focus | Tools and methods | Status |
-| --- | --- | --- | --- |
-| **01 · [Olist Challenge](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/)** | Investigate sales, repeat purchasing and logistics using historical Brazilian e-commerce data. | Power BI, Power Query; DAX in development | In development |
-| **02 · [Human Development in Brazil](https://jfwelias-tech.github.io/portfolio-dados/projects/idhm-brasil/)** | Compare municipal IDHM (1991, 2000, 2010) across **5,565 municipalities**, using a consistent historical municipal dataset. | Python, pandas, exploratory analysis; Codex-assisted code development | Published |
-| **03 · [Alô, Cidade! — Curitiba's 156 Service Requests](https://jfwelias-tech.github.io/portfolio-dados/projects/alo-cidade/)** | Audit duplicate records and investigate demand patterns across **39,451 distinct requests** for municipal services. | SQL, MySQL, CTEs, window functions | Published |
-| **04 · [Titanic — Would Your Character Survive?](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/)** | Compare classification models and explore their estimates through an interactive passenger simulator. | Python, pandas, logistic regression, decision trees | Published |
+## Other work in progress
 
-**Olist is an academic case study inspired by a simulated consulting challenge.** Data preparation and validation are underway; the dashboard and validated business findings are still in development.
+- **[TH Work — AI-assisted CRM](https://jfwelias-tech.github.io/portfolio-dados/#projects):** business application project; publication pending. The portfolio card uses a conceptual illustration.
+- **[Summer’s Last Days](projects/summers-last-days/):** personal Python and Pygame learning project in development. The current artwork is concept art, and no playable game is published yet.
 
-The published projects are available to explore online. Their documentation explains the methods, limitations and areas for further improvement.
+## About me
 
-## Explore the analysis and code
+I hold a master's degree in Development Studies from Uppsala University and a bachelor's degree in International Relations from PUC-SP. I completed 94 hours of Data Analytics training at Harve Escola de Tecnologia and have continued studying Data Science. My portfolio combines that training with practical business experience.
 
-- **[Olist — project notes](projects/olist/README.md):** scope, original data source, preparation work and current progress.
-- **[IDHM — documentation and reproduction steps](projects/idhm-brasil/README.md):** dataset, Python processing, validation checks and the interactive dashboard.
-- **[Alô, Cidade! — SQL scripts](projects/alo-cidade/sql/README.md):** data profiling, duplicate auditing, temporal analysis and window functions. [Read the case study documentation in English](projects/alo-cidade/README.en.md).
-- **[Titanic — analysis notebook](Projeto_04_Titanic_Machine_Learning.ipynb):** exploratory analysis, missing-value handling, model comparison and evaluation on a held-out test set. [Project notes](projects/titanic/README.md).
+## Run the site locally
 
-## Run the portfolio locally
-
-The website uses HTML, CSS and JavaScript and is hosted on GitHub Pages. With Git and Python installed:
+The portfolio website uses HTML, CSS and JavaScript. With Git and Python installed:
 
 ```bash
 git clone https://github.com/jfwelias-tech/portfolio-dados.git
@@ -38,8 +34,8 @@ cd portfolio-dados
 python -m http.server 8000
 ```
 
-Open [localhost:8000](http://localhost:8000). Dataset requirements and instructions for reproducing each analysis are documented in the project links above.
+Open [localhost:8000](http://localhost:8000). Reproduction requirements for each analysis are documented in its project folder.
 
 ## Contact
 
-Interested in my work in **Data Analytics or Business Intelligence**? Connect with me on [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) or email [jfwelias@gmail.com](mailto:jfwelias@gmail.com).
+For Data Analytics or Business Intelligence opportunities, connect on [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) or email [jfwelias@gmail.com](mailto:jfwelias@gmail.com).
