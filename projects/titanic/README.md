@@ -1,6 +1,6 @@
 # Projeto 04 · Titanic: seu personagem sobreviveria?
 
-[Embarcar no simulador](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/)
+[English](README.en.md) · [Embarcar no simulador](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/)
 
 ## O problema
 
