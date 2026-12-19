@@ -1,6 +1,6 @@
 # Projeto 01 | Desafio Olist
 
-**Status:** publicado · Power BI, Power Query e DAX.
+**Status:** publicado · Power BI, Power Query e DAX. · [English](README.en.md)
 
 [Estudo de caso no portfólio](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/) · [Apresentação em PDF (PT)](../../downloads/Desafio_Olist_Resultados_PowerBI_PT.pdf) · [Presentation PDF (EN)](../../downloads/Olist_Challenge_PowerBI_Results_EN.pdf) · [Baixar o arquivo Power BI pelo site](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/#results)
 
