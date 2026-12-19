@@ -1,5 +1,7 @@
 # Consultas SQL — Alô, Cidade!
 
+[English](README.en.md) · [Estudo de caso](../README.md)
+
 Este diretório reúne **consultas já executadas e conferidas** e **consultas adicionais preparadas para MySQL 8**, organizadas segundo o fluxo real da investigação. O status distingue verificações concluídas das etapas ainda pendentes.
 
 | Arquivo | O que demonstra | Status |
