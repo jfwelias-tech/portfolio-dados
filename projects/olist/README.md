@@ -4,9 +4,9 @@
 
 [Estudo de caso no portfólio](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/) · [Apresentação em PDF (PT)](../../downloads/Desafio_Olist_Resultados_PowerBI_PT.pdf) · [Presentation PDF (EN)](../../downloads/Olist_Challenge_PowerBI_Results_EN.pdf) · [Baixar o arquivo Power BI pelo site](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/#results)
 
-O download do PBIX é montado no navegador a partir de sete partes armazenadas em `downloads/`, pois o conector de publicação limita o tamanho de cada envio. Tamanho final: 61.223.967 bytes; SHA-256: `f09b3d8c03b62ea81839d6f37219b4f1597a4de1307b9cfb239208a847acd370`.
-
 Estudo acadêmico independente, inspirado em uma simulação de consultoria da Harve Escola de Tecnologia. Não foi contratado pela Olist e não descreve sua operação atual.
+
+**Resultado entregue:** painel Power BI de oito páginas, apresentações em português e inglês e arquivo PBIX para inspeção das medidas e do modelo.
 
 ## O desafio
 
@@ -29,3 +29,7 @@ Fonte: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/dat
 - Beleza e Saúde lidera em valor de vendas; Cama, Mesa e Banho em volume de itens.
 
 Os PDFs estão disponíveis em português e inglês. A versão em inglês traduz os textos de apresentação, mantendo os prints originais do painel e o arquivo PBIX em português. Usei o ChatGPT como tutor para esclarecer dúvidas de Power BI e DAX; testei sugestões e conferi os resultados.
+
+## Arquivo Power BI e integridade
+
+O download do PBIX é montado no navegador a partir de sete partes armazenadas em `downloads/`, devido ao limite de tamanho por envio do conector de publicação. Tamanho final: 61.223.967 bytes; SHA-256: `f09b3d8c03b62ea81839d6f37219b4f1597a4de1307b9cfb239208a847acd370`.
