@@ -1,5 +1,7 @@
 # João Felipe | Data Analytics & Business Intelligence
 
+[Português](README.pt.md)
+
 I turn business questions into reliable indicators, dashboards and analyses. In my administrative and BI work, I use sales, order and production data to support decisions. This portfolio shows how I approach data quality, SQL analysis, visualization and predictive modeling.
 
 [Explore the portfolio (PT / EN)](https://jfwelias-tech.github.io/portfolio-dados/) · [LinkedIn](https://www.linkedin.com/in/joao-felipe-w-elias/) · [Résumé (EN)](assets/CV_Joao_Felipe_EN.pdf) · [Currículo (PT)](assets/CV_Joao_Felipe_PT.pdf)
@@ -8,10 +10,10 @@ I turn business questions into reliable indicators, dashboards and analyses. In 
 
 | Project | Question and result | Evidence of work |
 | --- | --- | --- |
-| **01 · [Olist: sales and operations](projects/olist/README.md)** | Analyzed historical e-commerce orders, payment methods, repeat purchases and delivery performance; produced an eight-page Power BI report. | [Case study](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/) · [PDF (EN)](downloads/Olist_Challenge_PowerBI_Results_EN.pdf) · [PDF (PT)](downloads/Desafio_Olist_Resultados_PowerBI_PT.pdf) · PBIX download on the case-study page |
+| **01 · [Olist: sales and operations](projects/olist/README.en.md)** | Analyzed historical e-commerce orders, payment methods, repeat purchases and delivery performance; produced an eight-page Power BI report. | [Case study](https://jfwelias-tech.github.io/portfolio-dados/projects/olist/) · [PDF (EN)](downloads/Olist_Challenge_PowerBI_Results_EN.pdf) · [PDF (PT)](downloads/Desafio_Olist_Resultados_PowerBI_PT.pdf) · PBIX download on the case-study page |
 | **02 · [Municipal IDHM in Brazil](projects/idhm-brasil/README.en.md)** | Compared 5,565 municipalities in 1991, 2000 and 2010, with checks on coverage, keys and index values. | [Interactive dashboard](https://jfwelias-tech.github.io/portfolio-dados/projects/idhm-brasil/) · [Python analysis](projects/idhm-brasil/scripts/analyze_idhm.py) |
-| **03 · [Alô, Cidade! — Curitiba 156](projects/alo-cidade/README.en.md)** | Distinguished 41,490 records from 39,451 distinct service requests before analyzing temporal and geographic patterns. | [Case study](https://jfwelias-tech.github.io/portfolio-dados/projects/alo-cidade/) · [SQL scripts and validation status](projects/alo-cidade/sql/README.md) |
-| **04 · [Titanic passenger simulator](projects/titanic/README.md)** | Compared logistic regression and a decision tree; the selected tree reached 76.5% accuracy on a held-out test set. | [Notebook](Projeto_04_Titanic_Machine_Learning.ipynb) · [Interactive explanation](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/) |
+| **03 · [Alô, Cidade! — Curitiba 156](projects/alo-cidade/README.en.md)** | Distinguished 41,490 records from 39,451 distinct service requests before analyzing temporal and geographic patterns. | [Case study](https://jfwelias-tech.github.io/portfolio-dados/projects/alo-cidade/) · [SQL scripts and validation status](projects/alo-cidade/sql/README.en.md) |
+| **04 · [Titanic passenger simulator](projects/titanic/README.en.md)** | Compared logistic regression and a decision tree; the selected tree reached 76.5% accuracy on a held-out test set. | [Notebook](Projeto_04_Titanic_Machine_Learning.ipynb) · [Interactive explanation](https://jfwelias-tech.github.io/portfolio-dados/projects/titanic/) |
 
 The **Olist** project is an independent academic case study based on historical public data. It was not commissioned by Olist and does not describe its current operations. The **Alô, Cidade!** case study is published; its documentation identifies analyses still in progress and queries validated on a local CSV copy rather than the original MySQL server.
 
