@@ -1,13 +1,20 @@
 # Hello, City! — What the City's 156 Service Requests Reveal
 
 **Project 03 · SQL / MySQL · Data Quality · Exploratory Data Analysis**  
-**In progress · v0.2** · Updated Dec 18, 2026 · [Português](README.md)
+**Published case study · further analysis in progress** · Updated Dec 19, 2026 · [Português](README.md)
 
 > **Main question:** What do the service requests recorded by Curitiba’s 156 service reveal in this period, and what data-quality precautions are needed?
 
 | Records | Distinct requests | Variables | Observed period |
 |---:|---:|---:|---|
 | **41,490** | **39,451** | **21** | **Apr 1–May 1, 2024** |
+
+## At a glance
+
+- **Problem:** counting raw rows as requests would overstate demand because some request IDs have multiple versions.
+- **Decision:** use `COUNT(DISTINCT SOLICITACAO)` for demand metrics and retain versions for auditing: **41,490 records**, **39,451 distinct requests**.
+- **Result:** 73.6% of requests in this sample were recorded between 08:00 and 17:59. The bat-related investigation found 95 distinct requests; these are service records, not a measure of animal populations or disease incidence.
+- **Evidence:** [SQL queries and validation status](sql/README.md) · [charts and case study](index.html) · [data dictionary](docs/dicionario_dados.md).
 
 **Navigation:** [Executive summary](index.html#executive-summary) · [Visual index](index.html#indice) · [1. The Problem](#1-the-problem) · [2. The Approach](#2-the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL code](index.html#sql-examples) · [3. Results](#3-the-results) · [3.4 Bat case study](index.html#bats-findings)
 
