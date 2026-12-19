@@ -14,7 +14,7 @@
 - **Problem:** counting raw rows as requests would overstate demand because some request IDs have multiple versions.
 - **Decision:** use `COUNT(DISTINCT SOLICITACAO)` for demand metrics and retain versions for auditing: **41,490 records**, **39,451 distinct requests**.
 - **Result:** 73.6% of requests in this sample were recorded between 08:00 and 17:59. The bat-related investigation found 95 distinct requests; these are service records, not a measure of animal populations or disease incidence.
-- **Evidence:** [SQL queries and validation status](sql/README.md) · [charts and case study](index.html) · [data dictionary](docs/dicionario_dados.md).
+- **Evidence:** [SQL queries and validation status](sql/README.en.md) · [charts and case study](index.html) · [data dictionary](docs/dicionario_dados.md).
 
 **Navigation:** [Executive summary](index.html#executive-summary) · [Visual index](index.html#indice) · [1. The Problem](#1-the-problem) · [2. The Approach](#2-the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL code](index.html#sql-examples) · [3. Results](#3-the-results) · [3.4 Bat case study](index.html#bats-findings)
 
@@ -27,8 +27,6 @@
 Curitiba's 156 municipal service channel logs requests, complaints, reports and other citizen inquiries. Studying these records may help identify **when** people submit requests and, in future stages, **which topics** and **locations** dominate. But the unit of analysis must first be understood: one request ID can appear in multiple rows.
 
 This first release covers structural and quality checks, record granularity, and temporal patterns. Further analyses by topic, municipal department and geography are planned; the specific bat-related case study is already presented in the findings.
-
-**Changelog (v0.2, Dec 18, 2026):** status aligned with the portfolio; executive summary and dataset scope added to the project page.
 
 **Data source:** https://156.curitiba.pr.gov.br/Estatistica/Saiba-sobre-os-dados-de-atendimento-da-central-156
 
@@ -214,4 +212,4 @@ Night photograph of Curitiba Botanical Garden: [SamirNosteb, Wikimedia Commons](
 
 ---
 
-[Project webpage](index.html) · [SQL scripts](sql/README.md) · [Data dictionary (PT)](docs/dicionario_dados.md) · [Technical notes (PT)](docs/registro_etapas.md)
+[Project webpage](index.html) · [SQL scripts](sql/README.en.md) · [Data dictionary (PT)](docs/dicionario_dados.md) · [Technical notes (PT)](docs/registro_etapas.md)
