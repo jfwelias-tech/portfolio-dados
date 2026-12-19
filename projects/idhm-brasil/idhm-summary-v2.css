@@ -4,12 +4,12 @@
 .dark-stat-wide>strong{display:flex;align-items:baseline;gap:clamp(12px,2vw,30px);font-size:clamp(36px,4vw,58px);line-height:1.1;letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:#fff}
 .dark-stat-wide>strong span{font:inherit;color:inherit;letter-spacing:inherit}
 .dark-stat-wide>strong em{font-style:normal;font-size:.68em;line-height:1;color:#82e1c7}
-.dark-stat-wide>small{font-size:12px;line-height:1.5;letter-spacing:.035em;color:#d0e0e3;font-weight:600;text-transform:none}
+.dark-stat-wide>small{font-size:14px;line-height:1.5;letter-spacing:.02em;color:#d0e0e3;font-weight:600;text-transform:none}
 .idhm-ai-note{margin:24px 0 0;padding:16px 20px;border-left:3px solid #45bda2;background:#eff8f5;color:#28464a;font-size:14px;line-height:1.65}
 .idhm-ai-note strong{color:#16483e}
 @media(max-width:640px){
   .dark-stat-wide{min-height:190px;padding:22px 20px;gap:14px}
   .dark-stat-wide>span{font-size:11px}
   .dark-stat-wide>strong{font-size:clamp(29px,9vw,42px);gap:12px}
-  .dark-stat-wide>small{font-size:11px}
+  .dark-stat-wide>small{font-size:12px}
 }
