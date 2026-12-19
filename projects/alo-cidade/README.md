@@ -1,13 +1,20 @@
 # Alô, Cidade! — O que os Chamados 156 Revelam
 
 **Projeto 03 · SQL / MySQL · Qualidade de dados · Análise exploratória**  
-**Em desenvolvimento · v0.2** · Atualizado em 18/12/2026 · [English version](README.en.md)
+**Estudo de caso publicado · análises adicionais em andamento** · Atualizado em 19/12/2026 · [English version](README.en.md)
 
 > **Pergunta central:** o que as solicitações de serviço registradas pela Central 156 revelam neste período, e quais cuidados com a qualidade dos dados são necessários?
 
 | Registros | Solicitações distintas | Variáveis | Recorte observado |
 |---:|---:|---:|---|
 | **41.490** | **39.451** | **21** | **01/04/2024 a 01/05/2024** |
+
+## Em um minuto
+
+- **Problema:** contar linhas da base como chamados superestimaria a demanda, pois alguns protocolos têm várias versões.
+- **Decisão:** usar `COUNT(DISTINCT SOLICITACAO)` para medir demanda e preservar as versões para auditoria. São **41.490 registros**, mas **39.451 solicitações distintas**.
+- **Resultado:** 73,6% das solicitações do recorte foram registradas entre 08h e 17h59. A investigação específica sobre morcegos encontrou 95 protocolos; ela descreve registros do 156, não a população de animais nem incidência de doenças.
+- **Evidência:** [consultas SQL e status de validação](sql/README.md) · [painel e visualizações](index.html) · [dicionário de dados](docs/dicionario_dados.md).
 
 **Navegação:** [Resumo executivo](index.html#executive-summary) · [Índice visual](index.html#indice) · [1. O problema](#1-o-problema--the-problem) · [2. O processo](#2-a-solução-e-o-processo--the-approach) · [2.1 Checklist](index.html#data-checklist) · [2.2 SQL avançado](index.html#sql-examples) · [3. Resultados](#3-resultados-e-visualização--the-results) · [3.4 Morcegos](index.html#bats-findings)
 
@@ -22,8 +29,6 @@ A Central 156 de Curitiba recebe e registra diferentes demandas relacionadas a s
 Antes de construir indicadores, é necessário identificar a unidade de análise: **cada linha representa um registro**, mas uma solicitação pode aparecer em múltiplas linhas. Comparar volume de registros com volume de solicitações sem essa distinção pode distorcer conclusões.
 
 **Objetivos desta etapa:** validar estrutura e qualidade dos dados, definir a contagem por solicitação e investigar a distribuição temporal dos atendimentos. As análises por assunto, órgão e território serão aprofundadas nas próximas versões; a investigação específica sobre morcegos já integra os resultados.
-
-**Alterações (v0.2, 18/12/2026):** status alinhado ao portfólio; resumo executivo e escopo da base adicionados à página do projeto.
 
 **Fonte dos dados:** https://156.curitiba.pr.gov.br/Estatistica/Saiba-sobre-os-dados-de-atendimento-da-central-156
 
