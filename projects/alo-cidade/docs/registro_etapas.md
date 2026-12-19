@@ -1,4 +1,6 @@
-# Registro técnico — versão 0.1
+# Registro técnico — Alô, Cidade!
+
+**Escopo:** auditoria da base e análise temporal; a investigação sobre morcegos foi acrescentada posteriormente e seus resultados foram conferidos em SQL sobre a cópia CSV local. As consultas 06 e 07 ainda não foram reexecutadas no servidor MySQL original.
 
 **Etapas executadas:** exportação dos dados para análise local; inspeção de 21 colunas; perfil de qualidade; investigação de repetição dos identificadores; comparação de classificações e respostas; validação de datas; identificação de espaços extras em `HORARIO`; consultas temporais e semanais; exportação de agregado do heatmap; validação de soma de 39.451 solicitações.
 
@@ -19,6 +21,8 @@
 | Horários com espaços extras, válidos após `TRIM` | 41.490 |
 | Combinações observadas no heatmap | 167 |
 | Soma de solicitações no heatmap | 39.451 |
+| Solicitações distintas sobre morcegos | 95 |
+| Bairros com solicitações sobre morcegos | 47 |
 
 ## Decisões e advertências
 
@@ -28,4 +32,5 @@
 - **Visualização:** preencher com zero a combinação sábado às 04h que não possui observações no agregado; utilizar médias por dia observado para comparar dias da semana.
 - **Pendente:** investigar caracteres incorretos e acentuação antes de padronizar categorias.
 - **Limitações:** intervalo curto; dados descritivos; sem prova de causalidade nem avaliação de capacidade de atendimento.
-- **Próximas investigações:** assuntos, subdivisões, bairros/regionais e registros relacionados a morcegos. Não tratá-los como conclusões até a validação SQL.
+- **Investigação sobre morcegos:** 95 solicitações distintas, 46 na Regional Matriz. A comparação territorial usa solicitações do 156 como denominador, não população ou presença de animais; ver [análise e ressalvas](../README.md#34--descoberta-específica-distribuição-de-solicitações-sobre-morcegos-na-cidade) e [consulta SQL](../sql/07_morcegos_geografia_horarios.sql).
+- **Próximas investigações:** assuntos, subdivisões, bairros/regionais e órgãos responsáveis, com validação em SQL.
