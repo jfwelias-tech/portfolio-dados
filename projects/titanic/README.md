@@ -12,7 +12,7 @@ A base do Titanic é popular entre estudantes de ciência de dados em projetos d
 
 No Google Colab, explorei idade, sexo e classe da passagem com Python e Pandas. Separei 712 registros para treino e 179 para teste, preservando a proporção de sobreviventes. Havia 177 idades ausentes. Para os gráficos, usei as 714 idades registradas. Para o modelo, preenchi as lacunas com a mediana calculada dentro de cada etapa de treino.
 
-Comparei regressão logística e árvore de decisão nas mesmas cinco divisões do treino. A árvore, limitada a três níveis, atingiu 81,2% de acurácia média, contra 78,8% da regressão. Usei o Codex como apoio de IA para escrever e conferir o código. [Ler a análise no GitHub](../../Projeto_04_Titanic_Machine_Learning.ipynb) · [Abrir no Google Colab](https://colab.research.google.com/github/jfwelias-tech/portfolio-dados/blob/master/Projeto_04_Titanic_Machine_Learning.ipynb)
+Comparei regressão logística e árvore de decisão nas mesmas cinco divisões do treino. A árvore, limitada a três níveis, atingiu 81,2% de acurácia média, contra 78,8% da regressão. Usei o Codex como apoio de IA para escrever e conferir o código. [Ler a análise no GitHub](Projeto_04_Titanic_Machine_Learning.ipynb) · [Abrir no Google Colab](https://colab.research.google.com/github/jfwelias-tech/portfolio-dados/blob/master/projects/titanic/Projeto_04_Titanic_Machine_Learning.ipynb)
 
 ## Resultados e visualização
 

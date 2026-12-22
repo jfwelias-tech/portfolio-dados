@@ -10,7 +10,7 @@ Which passenger characteristics were associated with survival in the Titanic dat
 
 Using Python and pandas in Google Colab, I explored age, sex and ticket class. I split the data into 712 training and 179 test records, preserving the survival proportion. Age was missing for 177 passengers; charts use the 714 recorded ages. For modeling, I filled missing ages with a median calculated within each training stage.
 
-I compared logistic regression and a decision tree across the same five training folds. The tree, restricted to three levels, averaged 81.2% accuracy, versus 78.8% for logistic regression. Codex assisted with writing and checking the code. [Read the notebook](../../Projeto_04_Titanic_Machine_Learning.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/jfwelias-tech/portfolio-dados/blob/master/Projeto_04_Titanic_Machine_Learning.ipynb).
+I compared logistic regression and a decision tree across the same five training folds. The tree, restricted to three levels, averaged 81.2% accuracy, versus 78.8% for logistic regression. Codex assisted with writing and checking the code. [Read the notebook](Projeto_04_Titanic_Machine_Learning.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/jfwelias-tech/portfolio-dados/blob/master/projects/titanic/Projeto_04_Titanic_Machine_Learning.ipynb).
 
 ## Results and limitations
 
