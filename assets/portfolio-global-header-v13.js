@@ -91,8 +91,9 @@
       pt: {projects:'Projetos',about:'Sobre',contact:'Contato',cv:'Currículo ↓',file:'CV_Joao_Felipe_PT.pdf'},
       en: {projects:'Projects',about:'About',contact:'Contact',cv:'Résumé ↓',file:'CV_Joao_Felipe_EN.pdf'}
     };
-    let lang = 'pt';
-    try {if(localStorage.getItem(STORAGE)==='en') lang='en';} catch(_){}
+    const hashLanguage = () => ({'#en':'en','#pt':'pt'})[location.hash.toLowerCase()] || null;
+    let lang = hashLanguage() || 'pt';
+    if (!hashLanguage()) try {if(localStorage.getItem(STORAGE)==='en') lang='en';} catch(_) {}
 
     function paintLanguage(language, notify) {
       lang = language === 'en' ? 'en' : 'pt';
@@ -119,8 +120,15 @@
         proxy.querySelector(`[data-set-language="${lang}"]`).click();
       }
     }
-    buttons.forEach(btn=>btn.addEventListener('click',()=>paintLanguage(btn.dataset.lang,true)));
-    paintLanguage(lang,false);
+    buttons.forEach(btn=>btn.addEventListener('click',()=>{
+      history.replaceState(null,'',location.pathname+location.search+'#'+btn.dataset.lang);
+      paintLanguage(btn.dataset.lang,true);
+    }));
+    window.addEventListener('hashchange',()=>{
+      const selected=hashLanguage();
+      if(selected && selected!==lang) paintLanguage(selected,true);
+    });
+    paintLanguage(lang,Boolean(hashLanguage()));
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init,{once:true});
   else init();
