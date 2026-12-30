@@ -1,7 +1,8 @@
 (()=>{
   const STORE='jf_portfolio_lang';
-  let lang='pt';
-  try {const stored=localStorage.getItem(STORE);if(stored==='pt'||stored==='en')lang=stored;}catch(e){}
+  const hashLanguage = () => ({'#en':'en','#pt':'pt'})[location.hash.toLowerCase()] || null;
+  let lang=hashLanguage() || 'pt';
+  if(!hashLanguage()) try {const stored=localStorage.getItem(STORE);if(stored==='pt'||stored==='en')lang=stored;}catch(e){}
   const filters=[...document.querySelectorAll('[data-filter]')];
   const cards=[...document.querySelectorAll('[data-project-card]')];
   const empty=document.getElementById('skill-filter-empty');
@@ -24,11 +25,12 @@
   }
   document.addEventListener('click',e=>{
     const language=e.target.closest('[data-set-language]');
-    if(language){lang=language.dataset.setLanguage;try{localStorage.setItem(STORE,lang);}catch(e){}updateTranslation();return;}
+    if(language){lang=language.dataset.setLanguage;history.replaceState(null,'',location.pathname+location.search+'#'+lang);try{localStorage.setItem(STORE,lang);}catch(e){}updateTranslation();return;}
     const filter=e.target.closest('[data-filter]');if(filter){updateFilters(filter.dataset.filter);return;}
     const tag=e.target.closest('[data-tag-skill]');if(tag){updateFilters(tag.dataset.tagSkill);document.getElementById('project-skill-filters')?.scrollIntoView({behavior:'smooth',block:'center'});return;}
     if(e.target.closest('[data-reset-filter]'))updateFilters('all');
   });
+  window.addEventListener('hashchange',()=>{const selected=hashLanguage();if(selected){lang=selected;try{localStorage.setItem(STORE,lang);}catch(e){}updateTranslation();}});
   const q=new URLSearchParams(location.search).get('skill');
   if(q&&filters.some(b=>b.dataset.filter===q))active=q;
   updateTranslation();
